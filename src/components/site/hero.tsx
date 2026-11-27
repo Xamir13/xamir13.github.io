@@ -220,7 +220,7 @@ export function Hero() {
                       "translate3d(calc(var(--par-x, 0) * 16px), calc(var(--par-y, 0) * 14px), 0)",
                   }}
                 >
-                  <span className="block h-32 w-32 rounded-full bg-primary/25 blur-2xl md:h-36 md:w-36" />
+                  <span className="block h-28 w-28 rounded-full bg-primary/25 blur-2xl sm:h-32 sm:w-32 md:h-36 md:w-36" />
                 </div>
 
                 {/* layer 2 — the portrait itself (tilts as one object) */}
@@ -241,11 +241,17 @@ export function Hero() {
                     aria-hidden="true"
                     className="depth-ring depth-glow absolute -inset-2 rounded-full opacity-0 shadow-[0_0_36px_hsl(var(--primary)/0.45)]"
                   />
-                  <span className="relative flex h-32 w-32 shrink-0 overflow-hidden rounded-full border-4 border-border shadow-xl md:h-36 md:w-36">
+                  <span className="relative flex h-28 w-28 shrink-0 overflow-hidden rounded-full border-4 border-border shadow-xl sm:h-32 sm:w-32 md:h-36 md:w-36">
                     <img
                       src={withBase(profile.avatarImage)}
                       alt={`${t("hero.portrait")} ${pick(profile.fullName, profile.fullNameEn)}`}
-                      className="depth-img h-full w-full object-cover object-top"
+                      className="depth-img h-full w-full object-cover object-top dark:hidden"
+                    />
+                    <img
+                      src={withBase("/images/profile-dark.jpg")}
+                      alt=""
+                      aria-hidden="true"
+                      className="depth-img hidden h-full w-full object-cover object-top dark:block"
                     />
                   </span>
                 </div>
