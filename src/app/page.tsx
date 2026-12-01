@@ -18,6 +18,7 @@ import { Navbar } from "@/components/site/navbar";
 import { Hero } from "@/components/site/hero";
 import { TechRush } from "@/components/site/tech-rush";
 import { Section } from "@/components/site/section";
+import { LearningTimeline } from "@/components/site/learning-timeline";
 import { Footer } from "@/components/site/footer";
 
 export default function Home() {
@@ -85,6 +86,7 @@ export default function Home() {
             theme="primary"
             cardType="skillCategory"
           />
+          <LearningTimeline />
           <Section id="contact" title={t("sec.contact")} icon={Mail} theme="contact" />
         </div>
       </main>
