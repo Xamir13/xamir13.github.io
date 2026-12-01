@@ -5,7 +5,6 @@ import {
   Briefcase,
   Coffee,
   CodeXml,
-  Command,
   FerrisWheel,
   FileDown,
   Github,
@@ -80,7 +79,6 @@ export const navItems: {
   labelEn: string;
   icon: LucideIcon;
 }[] = [
-  { href: "#command-center", label: "مرکز فرمان", labelEn: "Command Center", icon: Command },
   { href: "#projects", label: "کارها", labelEn: "Work", icon: Lightbulb },
   { href: "/blog", label: "بلاگ", labelEn: "Blog", icon: FerrisWheel },
   { href: "#about", label: "درباره من", labelEn: "About Me", icon: User },
