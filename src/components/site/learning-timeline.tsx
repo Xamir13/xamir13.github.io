@@ -9,6 +9,7 @@ import {
   Code2,
   Rocket,
   Route,
+  type LucideIcon,
 } from "lucide-react";
 
 import { useLang } from "@/lib/lang";
@@ -17,7 +18,19 @@ import { DepthRegion } from "@/components/site/depth-region";
 import { SectionIndicator, SectionTitle } from "@/components/site/section-indicator";
 import { TiltCard } from "@/components/site/tilt-card";
 
-const milestones = [
+type TimelineMilestone = {
+  step: string;
+  icon: LucideIcon;
+  eyebrow: { fa: string; en: string };
+  title: { fa: string; en: string };
+  meta: { fa: string; en: string };
+  status: { fa: string; en: string };
+  description: { fa: string; en: string };
+  tags: string[];
+  links?: { href: string; label: string; labelEn: string }[];
+};
+
+const milestones: TimelineMilestone[] = [
   {
     step: "01",
     icon: BookOpen,
