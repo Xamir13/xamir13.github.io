@@ -28,9 +28,7 @@ export default function Home() {
     <>
       <Navbar />
       <main id="main-content" className="grow">
-        <section id="command-center" className="scroll-mt-24">
-          <DeveloperCommandCenter />
-        </section>
+        <DeveloperCommandCenter />
         <div className="border-y border-border/40 bg-muted/20">
           <TechRush />
         </div>
