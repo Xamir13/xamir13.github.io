@@ -1,31 +1,26 @@
 "use client";
 
 import * as React from "react";
-import Link from "next/link";
 import { AnimatePresence, motion } from "framer-motion";
 import {
   Activity,
-  ArrowDown,
   ArrowLeft,
   ArrowRight,
   ArrowUpRight,
   BookOpen,
   Braces,
   Check,
-  ChevronDown,
   CircleDot,
   Clock3,
   Code2,
   Command,
   Compass,
-  Database,
   ExternalLink,
   FolderGit2,
   Github,
   Layers3,
   Play,
   RefreshCw,
-  Rocket,
   Search,
   Server,
   Sparkles,
@@ -771,7 +766,7 @@ export function DeveloperCommandCenter() {
   const { lang, pick } = useLang();
   const [activePanel, setActivePanel] = React.useState<PanelName>("overview");
   const [query, setQuery] = React.useState("");
-  const [welcomeOpen, setWelcomeOpen] = React.useState(true);
+  const [welcomeOpen, setWelcomeOpen] = React.useState(false);
   const inputRef = React.useRef<HTMLInputElement>(null);
 
   const copy = {
@@ -904,13 +899,27 @@ export function DeveloperCommandCenter() {
     setQuery("");
   };
 
+  const returnHome = React.useCallback(() => {
+    setActivePanel("overview");
+    setQuery("");
+  }, []);
+
+  const dismissWelcome = React.useCallback(() => {
+    setWelcomeOpen(false);
+    try {
+      sessionStorage.setItem("developer-center-welcomed", "1");
+    } catch {
+      // No persistent state is required for the workspace itself.
+    }
+  }, []);
+
   React.useEffect(() => {
     try {
-      if (sessionStorage.getItem("developer-center-welcomed")) {
-        setWelcomeOpen(false);
+      if (!sessionStorage.getItem("developer-center-welcomed")) {
+        setWelcomeOpen(true);
       }
     } catch {
-      // The welcome remains available when session storage is disabled.
+      setWelcomeOpen(true);
     }
   }, []);
 
@@ -927,16 +936,7 @@ export function DeveloperCommandCenter() {
     };
     window.addEventListener("keydown", onKeyDown);
     return () => window.removeEventListener("keydown", onKeyDown);
-  }, [activePanel, welcomeOpen]);
-
-  const dismissWelcome = () => {
-    setWelcomeOpen(false);
-    try {
-      sessionStorage.setItem("developer-center-welcomed", "1");
-    } catch {
-      // No persistent state is required for the workspace itself.
-    }
-  };
+  }, [activePanel, welcomeOpen, dismissWelcome, returnHome]);
 
   return (
     <>
