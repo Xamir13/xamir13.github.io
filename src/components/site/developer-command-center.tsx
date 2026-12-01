@@ -206,7 +206,7 @@ function ArchitectureExplorer({ lang }: { lang: "fa" | "en" }) {
       ? selectedProject.architectureEn ?? selectedProject.architecture
       : selectedProject.architecture) ??
     selectedProject.techAll.map((value, index) => ({
-      label: lang === "fa" ? \`فناوری \${index + 1}\` : \`Technology \${index + 1}\`,
+      label: lang === "fa" ? `فناوری ${index + 1}` : `Technology ${index + 1}`,
       value,
     }));
 
@@ -259,7 +259,7 @@ function ArchitectureExplorer({ lang }: { lang: "fa" | "en" }) {
           <div className="relative space-y-2.5">
             {architecture.map((node, index) => (
               <motion.div
-                key={\`\${node.label}-\${index}\`}
+                key={`${node.label}-${index}`}
                 initial={{ opacity: 0, x: lang === "fa" ? 12 : -12 }}
                 animate={{ opacity: 1, x: 0 }}
                 transition={{ duration: 0.28, delay: index * 0.035 }}
@@ -365,24 +365,24 @@ function eventDescription(event: GitHubEvent, lang: "fa" | "en") {
   switch (event.type) {
     case "PushEvent":
       return lang === "fa"
-        ? \`ارسال کد به \${repo} · \${event.payload?.commits?.length ?? 0} تغییر\`
-        : \`Pushed to \${repo} · \${event.payload?.commits?.length ?? 0} commits\`;
+        ? `ارسال کد به ${repo} · ${event.payload?.commits?.length ?? 0} تغییر`
+        : `Pushed to ${repo} · ${event.payload?.commits?.length ?? 0} commits`;
     case "CreateEvent":
       return lang === "fa"
-        ? \`ایجاد \${event.payload?.ref_type ?? "مورد جدید"} در \${repo}\`
-        : \`Created a \${event.payload?.ref_type ?? "new item"} in \${repo}\`;
+        ? `ایجاد ${event.payload?.ref_type ?? "مورد جدید"} در ${repo}`
+        : `Created a ${event.payload?.ref_type ?? "new item"} in ${repo}`;
     case "PullRequestEvent":
-      return lang === "fa" ? \`فعالیت Pull Request در \${repo}\` : \`Pull request activity in \${repo}\`;
+      return lang === "fa" ? `فعالیت Pull Request در ${repo}` : `Pull request activity in ${repo}`;
     case "IssuesEvent":
-      return lang === "fa" ? \`فعالیت Issue در \${repo}\` : \`Issue activity in \${repo}\`;
+      return lang === "fa" ? `فعالیت Issue در ${repo}` : `Issue activity in ${repo}`;
     case "WatchEvent":
-      return lang === "fa" ? \`ستاره‌دار کردن \${repo}\` : \`Starred \${repo}\`;
+      return lang === "fa" ? `ستاره‌دار کردن ${repo}` : `Starred ${repo}`;
     case "ForkEvent":
-      return lang === "fa" ? \`Fork کردن \${repo}\` : \`Forked \${repo}\`;
+      return lang === "fa" ? `Fork کردن ${repo}` : `Forked ${repo}`;
     default:
       return lang === "fa"
-        ? \`فعالیت \${event.type.replace("Event", "")} در \${repo}\`
-        : \`\${event.type.replace("Event", "")} activity in \${repo}\`;
+        ? `فعالیت ${event.type.replace("Event", "")} در ${repo}`
+        : `${event.type.replace("Event", "")} activity in ${repo}`;
   }
 }
 
