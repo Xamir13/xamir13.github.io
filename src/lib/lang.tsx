@@ -61,6 +61,7 @@ const DICT: Record<string, DictEntry> = {
   "sec.education": { fa: "تحصیلات", en: "Education" },
   "sec.certs": { fa: "گواهینامه‌ها", en: "Certificates" },
   "sec.skills": { fa: "مهارت‌ها و تکنولوژی‌ها", en: "Skills & Technologies" },
+  "sec.learningPath": { fa: "مسیر یادگیری", en: "Learning Path" },
   "sec.contact": { fa: "تماس", en: "Contact" },
 
   /* about */
