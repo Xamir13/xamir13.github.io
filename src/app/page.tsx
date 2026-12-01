@@ -15,7 +15,7 @@ import {
 
 import { useLang } from "@/lib/lang";
 import { Navbar } from "@/components/site/navbar";
-import { Hero } from "@/components/site/hero";
+import { DeveloperCommandCenter } from "@/components/site/developer-command-center";
 import { TechRush } from "@/components/site/tech-rush";
 import { Section } from "@/components/site/section";
 import { LearningTimeline } from "@/components/site/learning-timeline";
@@ -28,8 +28,8 @@ export default function Home() {
     <>
       <Navbar />
       <main id="main-content" className="grow">
-        <section id="hero" className="scroll-mt-24">
-          <Hero />
+        <section id="command-center" className="scroll-mt-24">
+          <DeveloperCommandCenter />
         </section>
         <div className="border-y border-border/40 bg-muted/20">
           <TechRush />
