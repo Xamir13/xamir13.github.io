@@ -193,33 +193,38 @@ export function Navbar() {
               : "gap-4 px-4 md:px-6"
           )}
         >
-          <button
-            type="button"
-            onClick={() => {
-              setCollapsed((c) => !c);
-              if (!collapsed) setMobileOpen(false);
-            }}
-            className={cn(
-              "flex items-center shrink-0 rounded-lg outline-none text-foreground",
-              "focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-background",
-              "transition-transform duration-200 hover:scale-105 active:scale-95",
-              collapsed ? "p-2 justify-center w-full min-w-0" : "gap-2 py-1"
-            )}
-            aria-expanded={expanded}
-            aria-label={expanded ? t("nav.menuClose") : t("nav.menuOpen")}
-          >
-            <LogoMark size={36} sad={collapsed} />
-            <span
+          <div className="flex items-center shrink-0 gap-2 min-w-0">
+            <button
+              type="button"
+              onClick={() => {
+                setCollapsed((c) => !c);
+                if (!collapsed) setMobileOpen(false);
+              }}
               className={cn(
-                "hidden text-sm font-medium text-foreground truncate sm:block",
-                "transition-opacity duration-200",
-                collapsed ? "w-0 overflow-hidden opacity-0" : "opacity-100"
+                "flex items-center shrink-0 rounded-lg outline-none text-foreground",
+                "focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-background",
+                "transition-transform duration-200 hover:scale-105 active:scale-95",
+                collapsed ? "p-2 justify-center w-full min-w-0" : "p-1"
+              )}
+              aria-expanded={expanded}
+              aria-label={expanded ? t("nav.menuClose") : t("nav.menuOpen")}
+            >
+              <LogoMark size={36} sad={collapsed} />
+            </button>
+            <Link
+              href="/"
+              aria-label={pick("صفحه اصلی امیرعلی طاهری", "AmirAli Taheri home page")}
+              className={cn(
+                "hidden sm:block min-w-0 truncate rounded-lg text-sm font-medium text-foreground",
+                "outline-none transition-opacity duration-200 hover:text-primary",
+                "focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-background",
+                collapsed ? "pointer-events-none w-0 overflow-hidden opacity-0" : "opacity-100"
               )}
             >
-              {/* Language-aware site name: امیرعلی (fa) / AmirAli (en). */}
+              {/* The site name is a home link; the tiger button controls the menu. */}
               {pick(profile.username, profile.usernameEn)}
-            </span>
-          </button>
+            </Link>
+          </div>
 
           <ul
             className={cn(
