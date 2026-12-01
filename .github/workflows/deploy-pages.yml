@@ -1,10 +1,9 @@
-name: Deploy portfolio and v2 preview
+name: Deploy portfolio to GitHub Pages
 
 on:
   push:
     branches:
       - main
-      - portfolio-v2
   workflow_dispatch:
 
 permissions:
@@ -20,17 +19,8 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout main website source
+      - name: Checkout repository
         uses: actions/checkout@v6
-        with:
-          ref: main
-          path: main-site
-
-      - name: Checkout portfolio v2 source
-        uses: actions/checkout@v6
-        with:
-          ref: portfolio-v2
-          path: v2-source
 
       - name: Set up Bun
         uses: oven-sh/setup-bun@v2
@@ -40,38 +30,21 @@ jobs:
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
 
-      - name: Install main website dependencies
-        working-directory: main-site
+      - name: Install dependencies
         run: bun install --frozen-lockfile
 
-      - name: Build main website at the root URL
-        working-directory: main-site
+      - name: Build static website
         run: bun run build:pages
 
-      - name: Install v2 dependencies
-        working-directory: v2-source
-        run: bun install --frozen-lockfile
-
-      - name: Build v2 for the /preview/ path
-        working-directory: v2-source
-        env:
-          NEXT_PUBLIC_BASE_PATH: /preview
-        run: bun run build:pages
-
-      - name: Add v2 export under /preview/
-        run: |
-          rm -rf main-site/out/preview
-          mkdir -p main-site/out/preview
-          cp -a v2-source/out/. main-site/out/preview/
-
-      - name: Upload combined website
+      - name: Upload website artifact
         uses: actions/upload-pages-artifact@v4
         with:
-          path: main-site/out
+          path: ./out
 
   deploy:
     environment:
       name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     needs: build
     steps:
