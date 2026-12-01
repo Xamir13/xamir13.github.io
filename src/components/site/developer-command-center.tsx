@@ -33,7 +33,7 @@ import {
 import { useLang } from "@/lib/lang";
 import { cn } from "@/lib/utils";
 import { withBase } from "@/lib/paths";
-import { profile, projects, type Project } from "@/lib/site-data";
+import { profile, projects } from "@/lib/site-data";
 import { TiltCard } from "@/components/site/tilt-card";
 
 type PanelName = "overview" | "architecture" | "github" | "playground" | "now";
@@ -892,11 +892,6 @@ export function DeveloperCommandCenter() {
     if (action.href) {
       window.location.href = withBase(action.href);
     }
-  };
-
-  const returnHome = () => {
-    setActivePanel("overview");
-    setQuery("");
   };
 
   const returnHome = React.useCallback(() => {
