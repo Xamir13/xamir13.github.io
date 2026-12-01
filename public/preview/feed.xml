@@ -1,0 +1,827 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>بلاگ امیرعلی طاهری</title>
+    <link>https://xamir13.github.io</link>
+    <description>نوشته‌هایی درباره‌ی توسعه‌ی وب فارسی؛ Next.js، کارایی، فونت و معماری.</description>
+    <language>fa</language>
+    <lastBuildDate>Tue, 01 Dec 2026 17:14:38 GMT</lastBuildDate>
+    <atom:link href="https://xamir13.github.io/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Server و Client Components در React و Next.js؛ مرز درست میان سرور و مرورگر</title>
+      <link>https://xamir13.github.io/blog/react-server-client-components-practical-guide</link>
+      <guid isPermaLink="true">https://xamir13.github.io/blog/react-server-client-components-practical-guide</guid>
+      <description>چطور منطق داده، دسترسی به منابع محرمانه و رابط تعاملی را میان سرور و مرورگر تقسیم کنیم؛ همراه با مثال، خطاهای رایج و یک الگوی ترکیبی.</description>
+      <enclosure url="https://xamir13.github.io/api/og?title=Server+%D9%88+Client+Components+%D8%AF%D8%B1+React+%D9%88+Next.js%D8%9B+%D9%85%D8%B1%D8%B2+%D8%AF%D8%B1%D8%B3%D8%AA+%D9%85%DB%8C%D8%A7%D9%86+%D8%B3%D8%B1%D9%88%D8%B1+%D9%88+%D9%85%D8%B1%D9%88%D8%B1%DA%AF%D8%B1&amp;chip=%D9%85%D8%B9%D9%85%D8%A7%D8%B1%DB%8C+%D9%88%D8%A8&amp;date=%DB%B1%DB%B0+%D8%A2%D8%B0%D8%B1+%DB%B1%DB%B4%DB%B0%DB%B5&amp;v=s1haur" type="image/png" length="0" />
+      <category>معماری وب</category>
+      <category>React</category>
+      <category>Next.js</category>
+      <category>Server Components</category>
+      <category>Client Components</category>
+      <category>Architecture</category>
+      <pubDate>Tue, 01 Dec 2026 08:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>SSR، SSG، ISR و CSR؛ کدام روش رندر برای هر صفحه مناسب است؟</title>
+      <link>https://xamir13.github.io/blog/ssr-ssg-isr-csr-rendering-models</link>
+      <guid isPermaLink="true">https://xamir13.github.io/blog/ssr-ssg-isr-csr-rendering-models</guid>
+      <description>چهار روش رایج رندر وب را با مثال یک فروشگاه و وبلاگ مقایسه می‌کنیم؛ از سرعت پاسخ تا تازگی داده، هزینه سرور و تجربه کاربر.</description>
+      <enclosure url="https://xamir13.github.io/api/og?title=SSR%D8%8C+SSG%D8%8C+ISR+%D9%88+CSR%D8%9B+%DA%A9%D8%AF%D8%A7%D9%85+%D8%B1%D9%88%D8%B4+%D8%B1%D9%86%D8%AF%D8%B1+%D8%A8%D8%B1%D8%A7%DB%8C+%D9%87%D8%B1+%D8%B5%D9%81%D8%AD%D9%87+%D9%85%D9%86%D8%A7%D8%B3%D8%A8+%D8%A7%D8%B3%D8%AA%D8%9F&amp;chip=Web+Development&amp;date=%DB%B7+%D8%A2%D8%B0%D8%B1+%DB%B1%DB%B4%DB%B0%DB%B5&amp;v=1apnhuy" type="image/png" length="0" />
+      <category>Web Development</category>
+      <category>SSR</category>
+      <category>SSG</category>
+      <category>ISR</category>
+      <category>CSR</category>
+      <category>Rendering</category>
+      <pubDate>Sat, 28 Nov 2026 08:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>کش در Next.js؛ چرا به‌روزرسانی داده گاهی به کاربر نشان داده نمی‌شود؟</title>
+      <link>https://xamir13.github.io/blog/nextjs-cache-invalidation-guide</link>
+      <guid isPermaLink="true">https://xamir13.github.io/blog/nextjs-cache-invalidation-guide</guid>
+      <description>فرق کش درخواست، داده و صفحه چیست؟ با الگوی بازاعتبارسنجی زمان‌محور و رویدادمحور، کش مفید بسازیم بدون اینکه اطلاعات قدیمی به کاربر نشان دهیم.</description>
+      <enclosure url="https://xamir13.github.io/api/og?title=%DA%A9%D8%B4+%D8%AF%D8%B1+Next.js%D8%9B+%DA%86%D8%B1%D8%A7+%D8%A8%D9%87%E2%80%8C%D8%B1%D9%88%D8%B2%D8%B1%D8%B3%D8%A7%D9%86%DB%8C+%D8%AF%D8%A7%D8%AF%D9%87+%DA%AF%D8%A7%D9%87%DB%8C+%D8%A8%D9%87+%DA%A9%D8%A7%D8%B1%D8%A8%D8%B1+%D9%86%D8%B4%D8%A7%D9%86+%D8%AF%D8%A7%D8%AF%D9%87+%D9%86%D9%85%DB%8C%E2%80%8C%D8%B4%D9%88%D8%AF%D8%9F&amp;chip=Performance&amp;date=%DB%B4+%D8%A2%D8%B0%D8%B1+%DB%B1%DB%B4%DB%B0%DB%B5&amp;v=ty2wl9" type="image/png" length="0" />
+      <category>Performance</category>
+      <category>Next.js</category>
+      <category>Caching</category>
+      <category>Revalidation</category>
+      <category>Performance</category>
+      <category>Data Fetching</category>
+      <pubDate>Wed, 25 Nov 2026 08:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Hydration در React چیست و چرا خطای ناسازگاری سرور و مرورگر رخ می‌دهد؟</title>
+      <link>https://xamir13.github.io/blog/react-hydration-mismatch-explained</link>
+      <guid isPermaLink="true">https://xamir13.github.io/blog/react-hydration-mismatch-explained</guid>
+      <description>از HTML اولیه تا فعال‌شدن تعامل‌ها؛ علت‌های رایج Hydration Mismatch و روش پیدا کردن اختلاف‌های زمان، تصادفی‌بودن و داده مرورگر.</description>
+      <enclosure url="https://xamir13.github.io/api/og?title=Hydration+%D8%AF%D8%B1+React+%DA%86%DB%8C%D8%B3%D8%AA+%D9%88+%DA%86%D8%B1%D8%A7+%D8%AE%D8%B7%D8%A7%DB%8C+%D9%86%D8%A7%D8%B3%D8%A7%D8%B2%DA%AF%D8%A7%D8%B1%DB%8C+%D8%B3%D8%B1%D9%88%D8%B1+%D9%88+%D9%85%D8%B1%D9%88%D8%B1%DA%AF%D8%B1+%D8%B1%D8%AE+%D9%85%DB%8C%E2%80%8C%D8%AF%D9%87%D8%AF%D8%9F&amp;chip=Frontend&amp;date=%DB%B1+%D8%A2%D8%B0%D8%B1+%DB%B1%DB%B4%DB%B0%DB%B5&amp;v=1xr32z9" type="image/png" length="0" />
+      <category>Frontend</category>
+      <category>React</category>
+      <category>Hydration</category>
+      <category>SSR</category>
+      <category>Debugging</category>
+      <category>Frontend</category>
+      <pubDate>Sun, 22 Nov 2026 08:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>اعتبارسنجی ورودی API؛ چرا TypeScript به‌تنهایی کافی نیست؟</title>
+      <link>https://xamir13.github.io/blog/api-input-validation-schema-first</link>
+      <guid isPermaLink="true">https://xamir13.github.io/blog/api-input-validation-schema-first</guid>
+      <description>تفاوت نوع داده در زمان توسعه با اعتبارسنجی واقعی در زمان اجرا؛ طراحی Schema، پیام خطای روشن و جلوگیری از اعتماد بی‌جا به ورودی کاربر.</description>
+      <enclosure url="https://xamir13.github.io/api/og?title=%D8%A7%D8%B9%D8%AA%D8%A8%D8%A7%D8%B1%D8%B3%D9%86%D8%AC%DB%8C+%D9%88%D8%B1%D9%88%D8%AF%DB%8C+API%D8%9B+%DA%86%D8%B1%D8%A7+TypeScript+%D8%A8%D9%87%E2%80%8C%D8%AA%D9%86%D9%87%D8%A7%DB%8C%DB%8C+%DA%A9%D8%A7%D9%81%DB%8C+%D9%86%DB%8C%D8%B3%D8%AA%D8%9F&amp;chip=Backend&amp;date=%DB%B2%DB%B8+%D8%A2%D8%A8%D8%A7%D9%86+%DB%B1%DB%B4%DB%B0%DB%B5&amp;v=130nzjm" type="image/png" length="0" />
+      <category>Backend</category>
+      <category>API</category>
+      <category>TypeScript</category>
+      <category>Validation</category>
+      <category>Backend</category>
+      <category>Security</category>
+      <pubDate>Thu, 19 Nov 2026 08:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Pagination حرفه‌ای؛ چه زمانی Offset و چه زمانی Cursor مناسب‌تر است؟</title>
+      <link>https://xamir13.github.io/blog/cursor-vs-offset-pagination</link>
+      <guid isPermaLink="true">https://xamir13.github.io/blog/cursor-vs-offset-pagination</guid>
+      <description>صفحه‌بندی فقط تقسیم نتایج به چند صفحه نیست؛ پایداری مرتب‌سازی، رکوردهای جدید، Queryهای سنگین و تجربه کاربر را بررسی می‌کنیم.</description>
+      <enclosure url="https://xamir13.github.io/api/og?title=Pagination+%D8%AD%D8%B1%D9%81%D9%87%E2%80%8C%D8%A7%DB%8C%D8%9B+%DA%86%D9%87+%D8%B2%D9%85%D8%A7%D9%86%DB%8C+Offset+%D9%88+%DA%86%D9%87+%D8%B2%D9%85%D8%A7%D9%86%DB%8C+Cursor+%D9%85%D9%86%D8%A7%D8%B3%D8%A8%E2%80%8C%D8%AA%D8%B1+%D8%A7%D8%B3%D8%AA%D8%9F&amp;chip=Database&amp;date=%DB%B2%DB%B5+%D8%A2%D8%A8%D8%A7%D9%86+%DB%B1%DB%B4%DB%B0%DB%B5&amp;v=jfxw13" type="image/png" length="0" />
+      <category>Database</category>
+      <category>Pagination</category>
+      <category>SQL</category>
+      <category>API Design</category>
+      <category>Database</category>
+      <category>Performance</category>
+      <pubDate>Mon, 16 Nov 2026 08:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Transaction و اصول ACID؛ چطور چند تغییر را به یک عملیات مطمئن تبدیل کنیم؟</title>
+      <link>https://xamir13.github.io/blog/database-transactions-acid-practical</link>
+      <guid isPermaLink="true">https://xamir13.github.io/blog/database-transactions-acid-practical</guid>
+      <description>با مثال انتقال اعتبار و ثبت سفارش می‌بینیم چرا چند Query مرتبط باید با هم موفق یا ناموفق شوند و Isolation چه نقشی دارد.</description>
+      <enclosure url="https://xamir13.github.io/api/og?title=Transaction+%D9%88+%D8%A7%D8%B5%D9%88%D9%84+ACID%D8%9B+%DA%86%D8%B7%D9%88%D8%B1+%DA%86%D9%86%D8%AF+%D8%AA%D8%BA%DB%8C%DB%8C%D8%B1+%D8%B1%D8%A7+%D8%A8%D9%87+%DB%8C%DA%A9+%D8%B9%D9%85%D9%84%DB%8C%D8%A7%D8%AA+%D9%85%D8%B7%D9%85%D8%A6%D9%86+%D8%AA%D8%A8%D8%AF%DB%8C%D9%84+%DA%A9%D9%86%DB%8C%D9%85%D8%9F&amp;chip=Database&amp;date=%DB%B2%DB%B2+%D8%A2%D8%A8%D8%A7%D9%86+%DB%B1%DB%B4%DB%B0%DB%B5&amp;v=1c4o5sk" type="image/png" length="0" />
+      <category>Database</category>
+      <category>Database</category>
+      <category>SQL</category>
+      <category>Transactions</category>
+      <category>ACID</category>
+      <category>PostgreSQL</category>
+      <pubDate>Fri, 13 Nov 2026 08:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>خواندن EXPLAIN در PostgreSQL؛ قبل از افزودن Index، Query را بفهمیم</title>
+      <link>https://xamir13.github.io/blog/postgresql-explain-query-plans</link>
+      <guid isPermaLink="true">https://xamir13.github.io/blog/postgresql-explain-query-plans</guid>
+      <description>از Sequential Scan تا Index Scan و تخمین ردیف‌ها؛ یک روش مرحله‌ای برای تحلیل Query Plan و تشخیص گلوگاه واقعی پایگاه داده.</description>
+      <enclosure url="https://xamir13.github.io/api/og?title=%D8%AE%D9%88%D8%A7%D9%86%D8%AF%D9%86+EXPLAIN+%D8%AF%D8%B1+PostgreSQL%D8%9B+%D9%82%D8%A8%D9%84+%D8%A7%D8%B2+%D8%A7%D9%81%D8%B2%D9%88%D8%AF%D9%86+Index%D8%8C+Query+%D8%B1%D8%A7+%D8%A8%D9%81%D9%87%D9%85%DB%8C%D9%85&amp;chip=Database+Performance&amp;date=%DB%B1%DB%B9+%D8%A2%D8%A8%D8%A7%D9%86+%DB%B1%DB%B4%DB%B0%DB%B5&amp;v=wmv09" type="image/png" length="0" />
+      <category>Database Performance</category>
+      <category>PostgreSQL</category>
+      <category>EXPLAIN</category>
+      <category>SQL</category>
+      <category>Index</category>
+      <category>Query Optimization</category>
+      <pubDate>Tue, 10 Nov 2026 08:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>مشکل N+1 Query چیست و چطور تعداد درخواست‌های پایگاه داده را کاهش دهیم؟</title>
+      <link>https://xamir13.github.io/blog/n-plus-one-query-problem</link>
+      <guid isPermaLink="true">https://xamir13.github.io/blog/n-plus-one-query-problem</guid>
+      <description>یک صفحه ساده فهرست کاربران چگونه ناخواسته صدها Query می‌سازد؟ الگوی N+1، راهکارهای Join و Batch و هزینه بیش‌ازحد Fetching را بررسی می‌کنیم.</description>
+      <enclosure url="https://xamir13.github.io/api/og?title=%D9%85%D8%B4%DA%A9%D9%84+N%2B1+Query+%DA%86%DB%8C%D8%B3%D8%AA+%D9%88+%DA%86%D8%B7%D9%88%D8%B1+%D8%AA%D8%B9%D8%AF%D8%A7%D8%AF+%D8%AF%D8%B1%D8%AE%D9%88%D8%A7%D8%B3%D8%AA%E2%80%8C%D9%87%D8%A7%DB%8C+%D9%BE%D8%A7%DB%8C%DA%AF%D8%A7%D9%87+%D8%AF%D8%A7%D8%AF%D9%87+%D8%B1%D8%A7+%DA%A9%D8%A7%D9%87%D8%B4+%D8%AF%D9%87%DB%8C%D9%85%D8%9F&amp;chip=Database+Performance&amp;date=%DB%B1%DB%B6+%D8%A2%D8%A8%D8%A7%D9%86+%DB%B1%DB%B4%DB%B0%DB%B5&amp;v=1gqn2q7" type="image/png" length="0" />
+      <category>Database Performance</category>
+      <category>Database</category>
+      <category>ORM</category>
+      <category>N+1</category>
+      <category>Prisma</category>
+      <category>Performance</category>
+      <pubDate>Sat, 07 Nov 2026 08:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Connection Pooling در معماری Serverless؛ چرا تعداد اتصال‌های دیتابیس مهم است؟</title>
+      <link>https://xamir13.github.io/blog/serverless-database-connection-pooling</link>
+      <guid isPermaLink="true">https://xamir13.github.io/blog/serverless-database-connection-pooling</guid>
+      <description>هر درخواست Serverless اگر اتصال تازه بسازد، چه اتفاقی می‌افتد؟ مفهوم Pool، اتصال محدود، Pooler و تنظیم مناسب برای برنامه‌های پرترافیک.</description>
+      <enclosure url="https://xamir13.github.io/api/og?title=Connection+Pooling+%D8%AF%D8%B1+%D9%85%D8%B9%D9%85%D8%A7%D8%B1%DB%8C+Serverless%D8%9B+%DA%86%D8%B1%D8%A7+%D8%AA%D8%B9%D8%AF%D8%A7%D8%AF+%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C+%D8%AF%DB%8C%D8%AA%D8%A7%D8%A8%DB%8C%D8%B3+%D9%85%D9%87%D9%85+%D8%A7%D8%B3%D8%AA%D8%9F&amp;chip=Backend&amp;date=%DB%B1%DB%B3+%D8%A2%D8%A8%D8%A7%D9%86+%DB%B1%DB%B4%DB%B0%DB%B5&amp;v=1gw0uuj" type="image/png" length="0" />
+      <category>Backend</category>
+      <category>Serverless</category>
+      <category>PostgreSQL</category>
+      <category>Connection Pool</category>
+      <category>Prisma</category>
+      <category>Backend</category>
+      <pubDate>Wed, 04 Nov 2026 08:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Redis برای Cache؛ چه چیزی را ذخیره کنیم و چه زمانی آن را حذف کنیم؟</title>
+      <link>https://xamir13.github.io/blog/redis-cache-invalidation-patterns</link>
+      <guid isPermaLink="true">https://xamir13.github.io/blog/redis-cache-invalidation-patterns</guid>
+      <description>Cache Aside، TTL، کلیدگذاری و Cache Invalidation را با مثال پروفایل و کاتالوگ محصول می‌شناسیم؛ همراه با خطر داده کهنه و هجوم هم‌زمان درخواست‌ها.</description>
+      <enclosure url="https://xamir13.github.io/api/og?title=Redis+%D8%A8%D8%B1%D8%A7%DB%8C+Cache%D8%9B+%DA%86%D9%87+%DA%86%DB%8C%D8%B2%DB%8C+%D8%B1%D8%A7+%D8%B0%D8%AE%DB%8C%D8%B1%D9%87+%DA%A9%D9%86%DB%8C%D9%85+%D9%88+%DA%86%D9%87+%D8%B2%D9%85%D8%A7%D9%86%DB%8C+%D8%A2%D9%86+%D8%B1%D8%A7+%D8%AD%D8%B0%D9%81+%DA%A9%D9%86%DB%8C%D9%85%D8%9F&amp;chip=Performance&amp;date=%DB%B1%DB%B0+%D8%A2%D8%A8%D8%A7%D9%86+%DB%B1%DB%B4%DB%B0%DB%B5&amp;v=vsmaf5" type="image/png" length="0" />
+      <category>Performance</category>
+      <category>Redis</category>
+      <category>Caching</category>
+      <category>Backend</category>
+      <category>Performance</category>
+      <category>Data</category>
+      <pubDate>Sun, 01 Nov 2026 08:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Background Job و Queue؛ چرا همه کارها نباید در درخواست کاربر انجام شوند؟</title>
+      <link>https://xamir13.github.io/blog/background-jobs-queues-retries</link>
+      <guid isPermaLink="true">https://xamir13.github.io/blog/background-jobs-queues-retries</guid>
+      <description>ارسال ایمیل، پردازش تصویر و گزارش‌گیری را از مسیر پاسخ HTTP جدا کنیم؛ با صف، Worker، Retry و Dead Letter Queue آشنا می‌شویم.</description>
+      <enclosure url="https://xamir13.github.io/api/og?title=Background+Job+%D9%88+Queue%D8%9B+%DA%86%D8%B1%D8%A7+%D9%87%D9%85%D9%87+%DA%A9%D8%A7%D8%B1%D9%87%D8%A7+%D9%86%D8%A8%D8%A7%DB%8C%D8%AF+%D8%AF%D8%B1+%D8%AF%D8%B1%D8%AE%D9%88%D8%A7%D8%B3%D8%AA+%DA%A9%D8%A7%D8%B1%D8%A8%D8%B1+%D8%A7%D9%86%D8%AC%D8%A7%D9%85+%D8%B4%D9%88%D9%86%D8%AF%D8%9F&amp;chip=%D8%B2%DB%8C%D8%B1%D8%B3%D8%A7%D8%AE%D8%AA+%D9%88+%D8%A7%D9%86%D8%AA%D8%B4%D8%A7%D8%B1&amp;date=%DB%B7+%D8%A2%D8%A8%D8%A7%D9%86+%DB%B1%DB%B4%DB%B0%DB%B5&amp;v=199w5ud" type="image/png" length="0" />
+      <category>زیرساخت و انتشار</category>
+      <category>Queue</category>
+      <category>Background Jobs</category>
+      <category>Worker</category>
+      <category>Backend</category>
+      <category>Reliability</category>
+      <pubDate>Thu, 29 Oct 2026 08:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Webhook مطمئن طراحی کنیم؛ امضای درخواست، تکرار رویداد و Idempotency</title>
+      <link>https://xamir13.github.io/blog/webhooks-idempotency-reliable-events</link>
+      <guid isPermaLink="true">https://xamir13.github.io/blog/webhooks-idempotency-reliable-events</guid>
+      <description>چرا Webhook ممکن است چند بار برسد یا با تأخیر ارسال شود؟ یک الگوی امن برای دریافت، اعتبارسنجی، صف‌کردن و پردازش رویدادهای خارجی.</description>
+      <enclosure url="https://xamir13.github.io/api/og?title=Webhook+%D9%85%D8%B7%D9%85%D8%A6%D9%86+%D8%B7%D8%B1%D8%A7%D8%AD%DB%8C+%DA%A9%D9%86%DB%8C%D9%85%D8%9B+%D8%A7%D9%85%D8%B6%D8%A7%DB%8C+%D8%AF%D8%B1%D8%AE%D9%88%D8%A7%D8%B3%D8%AA%D8%8C+%D8%AA%DA%A9%D8%B1%D8%A7%D8%B1+%D8%B1%D9%88%DB%8C%D8%AF%D8%A7%D8%AF+%D9%88+Idempotency&amp;chip=Backend&amp;date=%DB%B4+%D8%A2%D8%A8%D8%A7%D9%86+%DB%B1%DB%B4%DB%B0%DB%B5&amp;v=1j9dqrf" type="image/png" length="0" />
+      <category>Backend</category>
+      <category>Webhook</category>
+      <category>API</category>
+      <category>Security</category>
+      <category>Idempotency</category>
+      <category>Backend</category>
+      <pubDate>Mon, 26 Oct 2026 08:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Rate Limiting در API؛ چگونه از مصرف بی‌رویه منابع جلوگیری کنیم؟</title>
+      <link>https://xamir13.github.io/blog/api-rate-limiting-design</link>
+      <guid isPermaLink="true">https://xamir13.github.io/blog/api-rate-limiting-design</guid>
+      <description>محدودیت درخواست بر اساس کاربر، IP و عملیات؛ تفاوت Fixed Window، Sliding Window و Token Bucket را با کاربرد واقعی بررسی می‌کنیم.</description>
+      <enclosure url="https://xamir13.github.io/api/og?title=Rate+Limiting+%D8%AF%D8%B1+API%D8%9B+%DA%86%DA%AF%D9%88%D9%86%D9%87+%D8%A7%D8%B2+%D9%85%D8%B5%D8%B1%D9%81+%D8%A8%DB%8C%E2%80%8C%D8%B1%D9%88%DB%8C%D9%87+%D9%85%D9%86%D8%A7%D8%A8%D8%B9+%D8%AC%D9%84%D9%88%DA%AF%DB%8C%D8%B1%DB%8C+%DA%A9%D9%86%DB%8C%D9%85%D8%9F&amp;chip=%D8%A7%D9%85%D9%86%DB%8C%D8%AA&amp;date=%DB%B1+%D8%A2%D8%A8%D8%A7%D9%86+%DB%B1%DB%B4%DB%B0%DB%B5&amp;v=1t73fu" type="image/png" length="0" />
+      <category>امنیت</category>
+      <category>API</category>
+      <category>Rate Limiting</category>
+      <category>Security</category>
+      <category>Backend</category>
+      <category>HTTP</category>
+      <pubDate>Fri, 23 Oct 2026 08:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Observability چیست؟ با Log، Metric و Trace رفتار واقعی نرم‌افزار را ببینیم</title>
+      <link>https://xamir13.github.io/blog/observability-logs-metrics-traces</link>
+      <guid isPermaLink="true">https://xamir13.github.io/blog/observability-logs-metrics-traces</guid>
+      <description>وقتی کاربر می‌گوید سایت کند است، از کجا شروع کنیم؟ سه سیگنال اصلی مشاهده‌پذیری و ارتباط آن‌ها با عیب‌یابی سرویس‌های چندبخشی.</description>
+      <enclosure url="https://xamir13.github.io/api/og?title=Observability+%DA%86%DB%8C%D8%B3%D8%AA%D8%9F+%D8%A8%D8%A7+Log%D8%8C+Metric+%D9%88+Trace+%D8%B1%D9%81%D8%AA%D8%A7%D8%B1+%D9%88%D8%A7%D9%82%D8%B9%DB%8C+%D9%86%D8%B1%D9%85%E2%80%8C%D8%A7%D9%81%D8%B2%D8%A7%D8%B1+%D8%B1%D8%A7+%D8%A8%D8%A8%DB%8C%D9%86%DB%8C%D9%85&amp;chip=%D8%B2%DB%8C%D8%B1%D8%B3%D8%A7%D8%AE%D8%AA+%D9%88+%D8%A7%D9%86%D8%AA%D8%B4%D8%A7%D8%B1&amp;date=%DB%B2%DB%B8+%D9%85%D9%87%D8%B1+%DB%B1%DB%B4%DB%B0%DB%B5&amp;v=1xkiisk" type="image/png" length="0" />
+      <category>زیرساخت و انتشار</category>
+      <category>Observability</category>
+      <category>Logging</category>
+      <category>Metrics</category>
+      <category>Tracing</category>
+      <category>DevOps</category>
+      <pubDate>Tue, 20 Oct 2026 08:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>طراحی قرارداد خطای API؛ کد وضعیت، ساختار پاسخ و پیام قابل فهم</title>
+      <link>https://xamir13.github.io/blog/api-error-contract-design</link>
+      <guid isPermaLink="true">https://xamir13.github.io/blog/api-error-contract-design</guid>
+      <description>چطور خطاهای اعتبارسنجی، مجوز، نبود داده و خطای سرور را یکدست برگردانیم تا هم فرانت‌اند و هم توسعه‌دهنده بتوانند درست واکنش نشان دهند؟</description>
+      <enclosure url="https://xamir13.github.io/api/og?title=%D8%B7%D8%B1%D8%A7%D8%AD%DB%8C+%D9%82%D8%B1%D8%A7%D8%B1%D8%AF%D8%A7%D8%AF+%D8%AE%D8%B7%D8%A7%DB%8C+API%D8%9B+%DA%A9%D8%AF+%D9%88%D8%B6%D8%B9%DB%8C%D8%AA%D8%8C+%D8%B3%D8%A7%D8%AE%D8%AA%D8%A7%D8%B1+%D9%BE%D8%A7%D8%B3%D8%AE+%D9%88+%D9%BE%DB%8C%D8%A7%D9%85+%D9%82%D8%A7%D8%A8%D9%84+%D9%81%D9%87%D9%85&amp;chip=Backend&amp;date=%DB%B2%DB%B5+%D9%85%D9%87%D8%B1+%DB%B1%DB%B4%DB%B0%DB%B5&amp;v=vn4i48" type="image/png" length="0" />
+      <category>Backend</category>
+      <category>API Design</category>
+      <category>HTTP</category>
+      <category>Error Handling</category>
+      <category>Backend</category>
+      <category>Developer Experience</category>
+      <pubDate>Sat, 17 Oct 2026 08:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Environment Variables و مدیریت Secret؛ تنظیمات را کجا نگه داریم؟</title>
+      <link>https://xamir13.github.io/blog/environment-variables-secrets-management</link>
+      <guid isPermaLink="true">https://xamir13.github.io/blog/environment-variables-secrets-management</guid>
+      <description>چرا API Key نباید داخل کد یا فایل عمومی باشد؟ فرق تنظیمات و رازها، محیط‌های توسعه و انتشار، چرخش کلید و جلوگیری از نشت اطلاعات.</description>
+      <enclosure url="https://xamir13.github.io/api/og?title=Environment+Variables+%D9%88+%D9%85%D8%AF%DB%8C%D8%B1%DB%8C%D8%AA+Secret%D8%9B+%D8%AA%D9%86%D8%B8%DB%8C%D9%85%D8%A7%D8%AA+%D8%B1%D8%A7+%DA%A9%D8%AC%D8%A7+%D9%86%DA%AF%D9%87+%D8%AF%D8%A7%D8%B1%DB%8C%D9%85%D8%9F&amp;chip=%D8%A7%D9%85%D9%86%DB%8C%D8%AA&amp;date=%DB%B2%DB%B2+%D9%85%D9%87%D8%B1+%DB%B1%DB%B4%DB%B0%DB%B5&amp;v=4c1shq" type="image/png" length="0" />
+      <category>امنیت</category>
+      <category>Environment Variables</category>
+      <category>Secrets</category>
+      <category>Security</category>
+      <category>Deployment</category>
+      <category>DevOps</category>
+      <pubDate>Wed, 14 Oct 2026 08:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>OAuth و OpenID Connect؛ تفاوت ورود با اجازه دسترسی چیست؟</title>
+      <link>https://xamir13.github.io/blog/oauth-oidc-pkce-explained</link>
+      <guid isPermaLink="true">https://xamir13.github.io/blog/oauth-oidc-pkce-explained</guid>
+      <description>OAuth مجوز دسترسی می‌دهد و OIDC هویت کاربر را استاندارد می‌کند؛ نقش Authorization Code، PKCE، Access Token و ID Token را بدون پیچیده‌گویی می‌فهمیم.</description>
+      <enclosure url="https://xamir13.github.io/api/og?title=OAuth+%D9%88+OpenID+Connect%D8%9B+%D8%AA%D9%81%D8%A7%D9%88%D8%AA+%D9%88%D8%B1%D9%88%D8%AF+%D8%A8%D8%A7+%D8%A7%D8%AC%D8%A7%D8%B2%D9%87+%D8%AF%D8%B3%D8%AA%D8%B1%D8%B3%DB%8C+%DA%86%DB%8C%D8%B3%D8%AA%D8%9F&amp;chip=Authentication&amp;date=%DB%B1%DB%B9+%D9%85%D9%87%D8%B1+%DB%B1%DB%B4%DB%B0%DB%B5&amp;v=1xu97td" type="image/png" length="0" />
+      <category>Authentication</category>
+      <category>OAuth 2.0</category>
+      <category>OpenID Connect</category>
+      <category>PKCE</category>
+      <category>Authentication</category>
+      <category>Security</category>
+      <pubDate>Sun, 11 Oct 2026 08:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Passkey و WebAuthn؛ ورود بدون رمز عبور چگونه کار می‌کند؟</title>
+      <link>https://xamir13.github.io/blog/passkeys-webauthn-passwordless-login</link>
+      <guid isPermaLink="true">https://xamir13.github.io/blog/passkeys-webauthn-passwordless-login</guid>
+      <description>کلید عمومی و خصوصی، تأیید دستگاه و اتصال Credential به دامنه را می‌شناسیم؛ مزایا، محدودیت‌ها و مسیر مهاجرت تدریجی از رمز عبور.</description>
+      <enclosure url="https://xamir13.github.io/api/og?title=Passkey+%D9%88+WebAuthn%D8%9B+%D9%88%D8%B1%D9%88%D8%AF+%D8%A8%D8%AF%D9%88%D9%86+%D8%B1%D9%85%D8%B2+%D8%B9%D8%A8%D9%88%D8%B1+%DA%86%DA%AF%D9%88%D9%86%D9%87+%DA%A9%D8%A7%D8%B1+%D9%85%DB%8C%E2%80%8C%DA%A9%D9%86%D8%AF%D8%9F&amp;chip=Authentication&amp;date=%DB%B1%DB%B6+%D9%85%D9%87%D8%B1+%DB%B1%DB%B4%DB%B0%DB%B5&amp;v=vf8zmv" type="image/png" length="0" />
+      <category>Authentication</category>
+      <category>Passkeys</category>
+      <category>WebAuthn</category>
+      <category>Authentication</category>
+      <category>Public Key Cryptography</category>
+      <category>Security</category>
+      <pubDate>Thu, 08 Oct 2026 08:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>CORS و CSRF چه تفاوتی دارند؟ دو مفهوم متفاوت در امنیت وب</title>
+      <link>https://xamir13.github.io/blog/cors-vs-csrf-web-security</link>
+      <guid isPermaLink="true">https://xamir13.github.io/blog/cors-vs-csrf-web-security</guid>
+      <description>CORS مجوز خواندن پاسخ میان Originها را کنترل می‌کند و CSRF سوءاستفاده از نشست کاربر است؛ نقش Cookie، SameSite و Token را می‌فهمیم.</description>
+      <enclosure url="https://xamir13.github.io/api/og?title=CORS+%D9%88+CSRF+%DA%86%D9%87+%D8%AA%D9%81%D8%A7%D9%88%D8%AA%DB%8C+%D8%AF%D8%A7%D8%B1%D9%86%D8%AF%D8%9F+%D8%AF%D9%88+%D9%85%D9%81%D9%87%D9%88%D9%85+%D9%85%D8%AA%D9%81%D8%A7%D9%88%D8%AA+%D8%AF%D8%B1+%D8%A7%D9%85%D9%86%DB%8C%D8%AA+%D9%88%D8%A8&amp;chip=%D8%A7%D9%85%D9%86%DB%8C%D8%AA+%D9%88%D8%A8&amp;date=%DB%B1%DB%B3+%D9%85%D9%87%D8%B1+%DB%B1%DB%B4%DB%B0%DB%B5&amp;v=lpq97a" type="image/png" length="0" />
+      <category>امنیت وب</category>
+      <category>CORS</category>
+      <category>CSRF</category>
+      <category>Cookies</category>
+      <category>Security</category>
+      <category>Web</category>
+      <pubDate>Mon, 05 Oct 2026 08:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Content Security Policy چیست؟ یک لایه دفاعی مهم برای کاهش خطر XSS</title>
+      <link>https://xamir13.github.io/blog/content-security-policy-practical</link>
+      <guid isPermaLink="true">https://xamir13.github.io/blog/content-security-policy-practical</guid>
+      <description>با محدودکردن منابع Script، Style، تصویر و Frame می‌توان سطح حمله مرورگر را کاهش داد؛ سیاست CSP را مرحله‌ای و بدون شکستن سایت فعال کنیم.</description>
+      <enclosure url="https://xamir13.github.io/api/og?title=Content+Security+Policy+%DA%86%DB%8C%D8%B3%D8%AA%D8%9F+%DB%8C%DA%A9+%D9%84%D8%A7%DB%8C%D9%87+%D8%AF%D9%81%D8%A7%D8%B9%DB%8C+%D9%85%D9%87%D9%85+%D8%A8%D8%B1%D8%A7%DB%8C+%DA%A9%D8%A7%D9%87%D8%B4+%D8%AE%D8%B7%D8%B1+XSS&amp;chip=%D8%A7%D9%85%D9%86%DB%8C%D8%AA+%D9%88%D8%A8&amp;date=%DB%B1%DB%B0+%D9%85%D9%87%D8%B1+%DB%B1%DB%B4%DB%B0%DB%B5&amp;v=1g9on08" type="image/png" length="0" />
+      <category>امنیت وب</category>
+      <category>CSP</category>
+      <category>XSS</category>
+      <category>HTTP Headers</category>
+      <category>Web Security</category>
+      <category>Frontend</category>
+      <pubDate>Fri, 02 Oct 2026 08:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>امنیت GitHub Actions؛ چطور Pipeline را بدون دسترسی اضافه اجرا کنیم؟</title>
+      <link>https://xamir13.github.io/blog/github-actions-workflow-security</link>
+      <guid isPermaLink="true">https://xamir13.github.io/blog/github-actions-workflow-security</guid>
+      <description>Workflowها بخشی از زنجیره تأمین نرم‌افزارند؛ مجوز GITHUB_TOKEN، نسخه Actionها، Secretها و اعتماد به Pull Request خارجی را بررسی می‌کنیم.</description>
+      <enclosure url="https://xamir13.github.io/api/og?title=%D8%A7%D9%85%D9%86%DB%8C%D8%AA+GitHub+Actions%D8%9B+%DA%86%D8%B7%D9%88%D8%B1+Pipeline+%D8%B1%D8%A7+%D8%A8%D8%AF%D9%88%D9%86+%D8%AF%D8%B3%D8%AA%D8%B1%D8%B3%DB%8C+%D8%A7%D8%B6%D8%A7%D9%81%D9%87+%D8%A7%D8%AC%D8%B1%D8%A7+%DA%A9%D9%86%DB%8C%D9%85%D8%9F&amp;chip=Git+%D9%88+GitHub&amp;date=%DB%B7+%D9%85%D9%87%D8%B1+%DB%B1%DB%B4%DB%B0%DB%B5&amp;v=1y0mgd2" type="image/png" length="0" />
+      <category>Git و GitHub</category>
+      <category>GitHub Actions</category>
+      <category>CI/CD</category>
+      <category>Security</category>
+      <category>DevOps</category>
+      <category>Supply Chain</category>
+      <pubDate>Tue, 29 Sep 2026 08:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Preview Deployment و Feature Flag؛ قبل از انتشار عمومی، تغییر را امن آزمایش کنیم</title>
+      <link>https://xamir13.github.io/blog/preview-deployments-feature-flags</link>
+      <guid isPermaLink="true">https://xamir13.github.io/blog/preview-deployments-feature-flags</guid>
+      <description>محیط Preview برای بررسی نسخه و Feature Flag برای کنترل قابلیت است؛ تفاوت آن‌ها، کاربردشان در تیم و نکات حفظ داده و دسترسی را می‌آموزیم.</description>
+      <enclosure url="https://xamir13.github.io/api/og?title=Preview+Deployment+%D9%88+Feature+Flag%D8%9B+%D9%82%D8%A8%D9%84+%D8%A7%D8%B2+%D8%A7%D9%86%D8%AA%D8%B4%D8%A7%D8%B1+%D8%B9%D9%85%D9%88%D9%85%DB%8C%D8%8C+%D8%AA%D8%BA%DB%8C%DB%8C%D8%B1+%D8%B1%D8%A7+%D8%A7%D9%85%D9%86+%D8%A2%D8%B2%D9%85%D8%A7%DB%8C%D8%B4+%DA%A9%D9%86%DB%8C%D9%85&amp;chip=%D8%B2%DB%8C%D8%B1%D8%B3%D8%A7%D8%AE%D8%AA+%D9%88+%D8%A7%D9%86%D8%AA%D8%B4%D8%A7%D8%B1&amp;date=%DB%B4+%D9%85%D9%87%D8%B1+%DB%B1%DB%B4%DB%B0%DB%B5&amp;v=7hp2q6" type="image/png" length="0" />
+      <category>زیرساخت و انتشار</category>
+      <category>Preview Deployment</category>
+      <category>Feature Flags</category>
+      <category>Release</category>
+      <category>CI/CD</category>
+      <category>Testing</category>
+      <pubDate>Sat, 26 Sep 2026 08:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Core Web Vitals در عمل؛ LCP، INP و CLS را چگونه بهتر کنیم؟</title>
+      <link>https://xamir13.github.io/blog/core-web-vitals-practical-optimization</link>
+      <guid isPermaLink="true">https://xamir13.github.io/blog/core-web-vitals-practical-optimization</guid>
+      <description>سه معیار تجربه واقعی کاربر را با روش اندازه‌گیری و چند اقدام عملی بررسی می‌کنیم؛ از تصویر Hero تا JavaScript سنگین و پرش چیدمان.</description>
+      <enclosure url="https://xamir13.github.io/api/og?title=Core+Web+Vitals+%D8%AF%D8%B1+%D8%B9%D9%85%D9%84%D8%9B+LCP%D8%8C+INP+%D9%88+CLS+%D8%B1%D8%A7+%DA%86%DA%AF%D9%88%D9%86%D9%87+%D8%A8%D9%87%D8%AA%D8%B1+%DA%A9%D9%86%DB%8C%D9%85%D8%9F&amp;chip=Performance&amp;date=%DB%B1+%D9%85%D9%87%D8%B1+%DB%B1%DB%B4%DB%B0%DB%B5&amp;v=jrlhnj" type="image/png" length="0" />
+      <category>Performance</category>
+      <category>Core Web Vitals</category>
+      <category>LCP</category>
+      <category>INP</category>
+      <category>CLS</category>
+      <category>Web Performance</category>
+      <pubDate>Wed, 23 Sep 2026 08:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>بهینه‌سازی تصویر و فونت در وب؛ کیفیت خوب با انتقال داده کمتر</title>
+      <link>https://xamir13.github.io/blog/image-font-optimization-web</link>
+      <guid isPermaLink="true">https://xamir13.github.io/blog/image-font-optimization-web</guid>
+      <description>فرمت تصویر، اندازه واقعی، Lazy Loading، اولویت تصویر اصلی و بارگذاری فونت را بررسی می‌کنیم؛ با چک‌لیست کاربردی برای صفحات سریع‌تر.</description>
+      <enclosure url="https://xamir13.github.io/api/og?title=%D8%A8%D9%87%DB%8C%D9%86%D9%87%E2%80%8C%D8%B3%D8%A7%D8%B2%DB%8C+%D8%AA%D8%B5%D9%88%DB%8C%D8%B1+%D9%88+%D9%81%D9%88%D9%86%D8%AA+%D8%AF%D8%B1+%D9%88%D8%A8%D8%9B+%DA%A9%DB%8C%D9%81%DB%8C%D8%AA+%D8%AE%D9%88%D8%A8+%D8%A8%D8%A7+%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D9%84+%D8%AF%D8%A7%D8%AF%D9%87+%DA%A9%D9%85%D8%AA%D8%B1&amp;chip=Performance&amp;date=%DB%B2%DB%B9+%D8%B4%D9%87%D8%B1%DB%8C%D9%88%D8%B1+%DB%B1%DB%B4%DB%B0%DB%B5&amp;v=je14bw" type="image/png" length="0" />
+      <category>Performance</category>
+      <category>Image Optimization</category>
+      <category>Fonts</category>
+      <category>Performance</category>
+      <category>LCP</category>
+      <category>Frontend</category>
+      <pubDate>Sun, 20 Sep 2026 08:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Design Token چیست؟ چطور رنگ و فاصله‌ها را به یک سیستم طراحی تبدیل کنیم؟</title>
+      <link>https://xamir13.github.io/blog/design-tokens-scalable-design-system</link>
+      <guid isPermaLink="true">https://xamir13.github.io/blog/design-tokens-scalable-design-system</guid>
+      <description>به‌جای رنگ‌های پراکنده و فاصله‌های تصادفی، مقیاس طراحی بسازیم؛ از Tokenهای رنگ و تایپوگرافی تا Theme، دسترسی‌پذیری و نگهداری آسان.</description>
+      <enclosure url="https://xamir13.github.io/api/og?title=Design+Token+%DA%86%DB%8C%D8%B3%D8%AA%D8%9F+%DA%86%D8%B7%D9%88%D8%B1+%D8%B1%D9%86%DA%AF+%D9%88+%D9%81%D8%A7%D8%B5%D9%84%D9%87%E2%80%8C%D9%87%D8%A7+%D8%B1%D8%A7+%D8%A8%D9%87+%DB%8C%DA%A9+%D8%B3%DB%8C%D8%B3%D8%AA%D9%85+%D8%B7%D8%B1%D8%A7%D8%AD%DB%8C+%D8%AA%D8%A8%D8%AF%DB%8C%D9%84+%DA%A9%D9%86%DB%8C%D9%85%D8%9F&amp;chip=%D8%AA%D8%AC%D8%B1%D8%A8%D9%87+%DA%A9%D8%A7%D8%B1%D8%A8%D8%B1%DB%8C&amp;date=%DB%B2%DB%B6+%D8%B4%D9%87%D8%B1%DB%8C%D9%88%D8%B1+%DB%B1%DB%B4%DB%B0%DB%B5&amp;v=4at6nm" type="image/png" length="0" />
+      <category>تجربه کاربری</category>
+      <category>Design System</category>
+      <category>Design Tokens</category>
+      <category>CSS</category>
+      <category>UI</category>
+      <category>Frontend</category>
+      <pubDate>Thu, 17 Sep 2026 08:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>ساخت وب‌سایت چندزبانه فارسی و انگلیسی؛ RTL فقط چرخاندن متن نیست</title>
+      <link>https://xamir13.github.io/blog/rtl-localization-bilingual-web-apps</link>
+      <guid isPermaLink="true">https://xamir13.github.io/blog/rtl-localization-bilingual-web-apps</guid>
+      <description>جهت نوشتار، تاریخ و عدد، فونت، آیکون، Layout و تست دو زبانه را بررسی می‌کنیم؛ با راهکارهایی برای جلوگیری از رابط‌های نامتقارن.</description>
+      <enclosure url="https://xamir13.github.io/api/og?title=%D8%B3%D8%A7%D8%AE%D8%AA+%D9%88%D8%A8%E2%80%8C%D8%B3%D8%A7%DB%8C%D8%AA+%DA%86%D9%86%D8%AF%D8%B2%D8%A8%D8%A7%D9%86%D9%87+%D9%81%D8%A7%D8%B1%D8%B3%DB%8C+%D9%88+%D8%A7%D9%86%DA%AF%D9%84%DB%8C%D8%B3%DB%8C%D8%9B+RTL+%D9%81%D9%82%D8%B7+%DA%86%D8%B1%D8%AE%D8%A7%D9%86%D8%AF%D9%86+%D9%85%D8%AA%D9%86+%D9%86%DB%8C%D8%B3%D8%AA&amp;chip=%D8%AA%D8%AC%D8%B1%D8%A8%D9%87+%DA%A9%D8%A7%D8%B1%D8%A8%D8%B1%DB%8C&amp;date=%DB%B2%DB%B3+%D8%B4%D9%87%D8%B1%DB%8C%D9%88%D8%B1+%DB%B1%DB%B4%DB%B0%DB%B5&amp;v=1dvhuwf" type="image/png" length="0" />
+      <category>تجربه کاربری</category>
+      <category>RTL</category>
+      <category>i18n</category>
+      <category>Localization</category>
+      <category>Persian</category>
+      <category>Accessibility</category>
+      <pubDate>Mon, 14 Sep 2026 08:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Loading، Empty و Error State؛ سه حالت فراموش‌شده در طراحی رابط کاربری</title>
+      <link>https://xamir13.github.io/blog/reliable-ui-loading-empty-error-states</link>
+      <guid isPermaLink="true">https://xamir13.github.io/blog/reliable-ui-loading-empty-error-states</guid>
+      <description>یک صفحه فقط حالت موفق ندارد؛ تجربه مناسب هنگام انتظار، نبود داده و خطا را طراحی کنیم تا کاربر همیشه بداند چه اتفاقی افتاده است.</description>
+      <enclosure url="https://xamir13.github.io/api/og?title=Loading%D8%8C+Empty+%D9%88+Error+State%D8%9B+%D8%B3%D9%87+%D8%AD%D8%A7%D9%84%D8%AA+%D9%81%D8%B1%D8%A7%D9%85%D9%88%D8%B4%E2%80%8C%D8%B4%D8%AF%D9%87+%D8%AF%D8%B1+%D8%B7%D8%B1%D8%A7%D8%AD%DB%8C+%D8%B1%D8%A7%D8%A8%D8%B7+%DA%A9%D8%A7%D8%B1%D8%A8%D8%B1%DB%8C&amp;chip=%D8%AA%D8%AC%D8%B1%D8%A8%D9%87+%DA%A9%D8%A7%D8%B1%D8%A8%D8%B1%DB%8C&amp;date=%DB%B2%DB%B0+%D8%B4%D9%87%D8%B1%DB%8C%D9%88%D8%B1+%DB%B1%DB%B4%DB%B0%DB%B5&amp;v=qpg6gw" type="image/png" length="0" />
+      <category>تجربه کاربری</category>
+      <category>UX</category>
+      <category>UI States</category>
+      <category>Loading</category>
+      <category>Error Handling</category>
+      <category>Frontend</category>
+      <pubDate>Fri, 11 Sep 2026 08:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Test Fixture و Mock؛ چطور تست قابل تکرار و قابل اعتماد بنویسیم؟</title>
+      <link>https://xamir13.github.io/blog/testing-fixtures-mocks-deterministic-tests</link>
+      <guid isPermaLink="true">https://xamir13.github.io/blog/testing-fixtures-mocks-deterministic-tests</guid>
+      <description>تست خوب نباید به ترتیب اجرا، شبکه واقعی یا داده تصادفی وابسته باشد؛ تفاوت Fixture، Stub و Mock را با مثال می‌آموزیم.</description>
+      <enclosure url="https://xamir13.github.io/api/og?title=Test+Fixture+%D9%88+Mock%D8%9B+%DA%86%D8%B7%D9%88%D8%B1+%D8%AA%D8%B3%D8%AA+%D9%82%D8%A7%D8%A8%D9%84+%D8%AA%DA%A9%D8%B1%D8%A7%D8%B1+%D9%88+%D9%82%D8%A7%D8%A8%D9%84+%D8%A7%D8%B9%D8%AA%D9%85%D8%A7%D8%AF+%D8%A8%D9%86%D9%88%DB%8C%D8%B3%DB%8C%D9%85%D8%9F&amp;chip=Testing&amp;date=%DB%B1%DB%B7+%D8%B4%D9%87%D8%B1%DB%8C%D9%88%D8%B1+%DB%B1%DB%B4%DB%B0%DB%B5&amp;v=1q20gp" type="image/png" length="0" />
+      <category>Testing</category>
+      <category>Testing</category>
+      <category>Fixtures</category>
+      <category>Mocking</category>
+      <category>Unit Test</category>
+      <category>Reliability</category>
+      <pubDate>Tue, 08 Sep 2026 08:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>بازبینی کد تولیدشده با AI؛ از اعتماد به خروجی تا بررسی مبتنی بر شواهد</title>
+      <link>https://xamir13.github.io/blog/ai-code-review-evidence-driven-workflow</link>
+      <guid isPermaLink="true">https://xamir13.github.io/blog/ai-code-review-evidence-driven-workflow</guid>
+      <description>چطور از AI برای تولید و بررسی کد استفاده کنیم بدون اینکه مسئولیت کیفیت را واگذار کنیم؛ با Diff کوچک، تست مستقل و بررسی امنیتی.</description>
+      <enclosure url="https://xamir13.github.io/api/og?title=%D8%A8%D8%A7%D8%B2%D8%A8%DB%8C%D9%86%DB%8C+%DA%A9%D8%AF+%D8%AA%D9%88%D9%84%DB%8C%D8%AF%D8%B4%D8%AF%D9%87+%D8%A8%D8%A7+AI%D8%9B+%D8%A7%D8%B2+%D8%A7%D8%B9%D8%AA%D9%85%D8%A7%D8%AF+%D8%A8%D9%87+%D8%AE%D8%B1%D9%88%D8%AC%DB%8C+%D8%AA%D8%A7+%D8%A8%D8%B1%D8%B1%D8%B3%DB%8C+%D9%85%D8%A8%D8%AA%D9%86%DB%8C+%D8%A8%D8%B1+%D8%B4%D9%88%D8%A7%D9%87%D8%AF&amp;chip=%D9%87%D9%88%D8%B4+%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C+%D9%88+%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87%E2%80%8C%D9%86%D9%88%DB%8C%D8%B3%DB%8C&amp;date=%DB%B1%DB%B4+%D8%B4%D9%87%D8%B1%DB%8C%D9%88%D8%B1+%DB%B1%DB%B4%DB%B0%DB%B5&amp;v=1tcagb1" type="image/png" length="0" />
+      <category>هوش مصنوعی و برنامه‌نویسی</category>
+      <category>AI Coding</category>
+      <category>Code Review</category>
+      <category>Testing</category>
+      <category>Git</category>
+      <category>Developer Workflow</category>
+      <pubDate>Sat, 05 Sep 2026 08:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>آیا AI واقعاً برنامه‌نویس‌ها را جایگزین می‌کند؟</title>
+      <link>https://xamir13.github.io/blog/will-ai-replace-programmers</link>
+      <guid isPermaLink="true">https://xamir13.github.io/blog/will-ai-replace-programmers</guid>
+      <description>از ابزارهایی که کد می‌نویسند تا مسئولیت خروجی؛ مروری بر اینکه نقش برنامه‌نویس در عصر AI چگونه در حال تغییر است و چه مهارت‌هایی اهمیت می‌یابد.</description>
+      <enclosure url="https://xamir13.github.io/api/og?title=%D8%A2%DB%8C%D8%A7+AI+%D9%88%D8%A7%D9%82%D8%B9%D8%A7%D9%8B+%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87%E2%80%8C%D9%86%D9%88%DB%8C%D8%B3%E2%80%8C%D9%87%D8%A7+%D8%B1%D8%A7+%D8%AC%D8%A7%DB%8C%DA%AF%D8%B2%DB%8C%D9%86+%D9%85%DB%8C%E2%80%8C%DA%A9%D9%86%D8%AF%D8%9F&amp;chip=%D9%87%D9%88%D8%B4+%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C+%D9%88+%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87%E2%80%8C%D9%86%D9%88%DB%8C%D8%B3%DB%8C&amp;date=%DB%B1%DB%B2+%D8%B4%D9%87%D8%B1%DB%8C%D9%88%D8%B1+%DB%B1%DB%B4%DB%B0%DB%B5&amp;v=8trwgw" type="image/png" length="0" />
+      <category>هوش مصنوعی و برنامه‌نویسی</category>
+      <category>AI</category>
+      <category>برنامه‌نویسی</category>
+      <category>AI Coding</category>
+      <category>Developer</category>
+      <category>آینده برنامه‌نویسی</category>
+      <pubDate>Thu, 03 Sep 2026 08:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>TypeScript چرا به یکی از مهم‌ترین زبان‌های دنیای وب تبدیل شد؟</title>
+      <link>https://xamir13.github.io/blog/why-typescript-became-essential</link>
+      <guid isPermaLink="true">https://xamir13.github.io/blog/why-typescript-became-essential</guid>
+      <description>GitHub در گزارش Octoverse 2025 اعلام کرد TypeScript به پرکاربردترین زبان روی GitHub تبدیل شده است؛ بررسی می‌کنیم این رشد از کجا آمده و چه ربطی به AI دارد.</description>
+      <enclosure url="https://xamir13.github.io/api/og?title=TypeScript+%DA%86%D8%B1%D8%A7+%D8%A8%D9%87+%DB%8C%DA%A9%DB%8C+%D8%A7%D8%B2+%D9%85%D9%87%D9%85%E2%80%8C%D8%AA%D8%B1%DB%8C%D9%86+%D8%B2%D8%A8%D8%A7%D9%86%E2%80%8C%D9%87%D8%A7%DB%8C+%D8%AF%D9%86%DB%8C%D8%A7%DB%8C+%D9%88%D8%A8+%D8%AA%D8%A8%D8%AF%DB%8C%D9%84+%D8%B4%D8%AF%D8%9F&amp;chip=Web+Development&amp;date=%DB%B2%DB%B9+%D9%85%D8%B1%D8%AF%D8%A7%D8%AF+%DB%B1%DB%B4%DB%B0%DB%B5&amp;v=1yggbg8" type="image/png" length="0" />
+      <category>Web Development</category>
+      <category>TypeScript</category>
+      <category>JavaScript</category>
+      <category>Frontend</category>
+      <category>Web</category>
+      <category>توسعه وب</category>
+      <pubDate>Thu, 20 Aug 2026 08:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>وقتی AI کد می‌نویسد، چه کسی مسئول باگ است؟</title>
+      <link>https://xamir13.github.io/blog/who-is-responsible-for-ai-bugs</link>
+      <guid isPermaLink="true">https://xamir13.github.io/blog/who-is-responsible-for-ai-bugs</guid>
+      <description>وقتی یک AI Agent سیستم احراز هویت می‌سازد و دو هفته بعد حفره‌ای امنیتی پیدا می‌شود، چه کسی مقصر است؟ پاسخ کوتاه: مسئولیت همچنان با انسان و تیم توسعه است.</description>
+      <enclosure url="https://xamir13.github.io/api/og?title=%D9%88%D9%82%D8%AA%DB%8C+AI+%DA%A9%D8%AF+%D9%85%DB%8C%E2%80%8C%D9%86%D9%88%DB%8C%D8%B3%D8%AF%D8%8C+%DA%86%D9%87+%DA%A9%D8%B3%DB%8C+%D9%85%D8%B3%D8%A6%D9%88%D9%84+%D8%A8%D8%A7%DA%AF+%D8%A7%D8%B3%D8%AA%D8%9F&amp;chip=%D9%85%D9%87%D9%86%D8%AF%D8%B3%DB%8C+%D9%86%D8%B1%D9%85%E2%80%8C%D8%A7%D9%81%D8%B2%D8%A7%D8%B1&amp;date=%DB%B1%DB%B5+%D9%85%D8%B1%D8%AF%D8%A7%D8%AF+%DB%B1%DB%B4%DB%B0%DB%B5&amp;v=1eqrexc" type="image/png" length="0" />
+      <category>مهندسی نرم‌افزار</category>
+      <category>AI Coding</category>
+      <category>Bug</category>
+      <category>Testing</category>
+      <category>Software Engineering</category>
+      <category>Code Review</category>
+      <pubDate>Thu, 06 Aug 2026 08:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>از یک ایده تا یک وب‌سایت واقعی؛ چرا ساخت پروژه از یادگیری کد مهم‌تر است؟</title>
+      <link>https://xamir13.github.io/blog/from-idea-to-real-website</link>
+      <guid isPermaLink="true">https://xamir13.github.io/blog/from-idea-to-real-website</guid>
+      <description>چرا ماه‌ها فقط آموزش دیدن کافی نیست و ساختن پروژه‌ی واقعی، مهم‌ترین معلم برنامه‌نویسی است؛ از Authentication و Database تا Deployment.</description>
+      <enclosure url="https://xamir13.github.io/api/og?title=%D8%A7%D8%B2+%DB%8C%DA%A9+%D8%A7%DB%8C%D8%AF%D9%87+%D8%AA%D8%A7+%DB%8C%DA%A9+%D9%88%D8%A8%E2%80%8C%D8%B3%D8%A7%DB%8C%D8%AA+%D9%88%D8%A7%D9%82%D8%B9%DB%8C%D8%9B+%DA%86%D8%B1%D8%A7+%D8%B3%D8%A7%D8%AE%D8%AA+%D9%BE%D8%B1%D9%88%DA%98%D9%87+%D8%A7%D8%B2+%DB%8C%D8%A7%D8%AF%DA%AF%DB%8C%D8%B1%DB%8C+%DA%A9%D8%AF+%D9%85%D9%87%D9%85%E2%80%8C%D8%AA%D8%B1+%D8%A7%D8%B3%D8%AA%D8%9F&amp;chip=%D9%85%D8%B3%DB%8C%D8%B1+%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87%E2%80%8C%D9%86%D9%88%DB%8C%D8%B3%DB%8C&amp;date=%DB%B1+%D9%85%D8%B1%D8%AF%D8%A7%D8%AF+%DB%B1%DB%B4%DB%B0%DB%B5&amp;v=1w6slwf" type="image/png" length="0" />
+      <category>مسیر برنامه‌نویسی</category>
+      <category>پروژه</category>
+      <category>یادگیری برنامه‌نویسی</category>
+      <category>Portfolio</category>
+      <category>Full Stack</category>
+      <pubDate>Thu, 23 Jul 2026 08:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Git فقط برای ذخیره کد نیست؛ چرا هر پروژه جدی به Version Control نیاز دارد؟</title>
+      <link>https://xamir13.github.io/blog/git-version-control-for-serious-projects</link>
+      <guid isPermaLink="true">https://xamir13.github.io/blog/git-version-control-for-serious-projects</guid>
+      <description>Commit، Branch و GitHub؛ چرا Version Control بخش اساسی Workflow حرفه‌ای توسعه نرم‌افزار است، نه فقط ابزاری برای برگرداندن فایل قبلی.</description>
+      <enclosure url="https://xamir13.github.io/api/og?title=Git+%D9%81%D9%82%D8%B7+%D8%A8%D8%B1%D8%A7%DB%8C+%D8%B0%D8%AE%DB%8C%D8%B1%D9%87+%DA%A9%D8%AF+%D9%86%DB%8C%D8%B3%D8%AA%D8%9B+%DA%86%D8%B1%D8%A7+%D9%87%D8%B1+%D9%BE%D8%B1%D9%88%DA%98%D9%87+%D8%AC%D8%AF%DB%8C+%D8%A8%D9%87+Version+Control+%D9%86%DB%8C%D8%A7%D8%B2+%D8%AF%D8%A7%D8%B1%D8%AF%D8%9F&amp;chip=%D8%A7%D8%A8%D8%B2%D8%A7%D8%B1%D9%87%D8%A7%DB%8C+%D8%AA%D9%88%D8%B3%D8%B9%D9%87&amp;date=%DB%B1%DB%B8+%D8%AA%DB%8C%D8%B1+%DB%B1%DB%B4%DB%B0%DB%B5&amp;v=r70nuo" type="image/png" length="0" />
+      <category>ابزارهای توسعه</category>
+      <category>Git</category>
+      <category>GitHub</category>
+      <category>Version Control</category>
+      <category>Software Development</category>
+      <pubDate>Thu, 09 Jul 2026 08:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>امنیت وب را نباید بعد از ساخت سایت شروع کرد</title>
+      <link>https://xamir13.github.io/blog/web-security-from-day-one</link>
+      <guid isPermaLink="true">https://xamir13.github.io/blog/web-security-from-day-one</guid>
+      <description>امنیت یک Feature نیست؛ یک Property برای کل سیستم است. چرا باید از طراحی سیستم وارد پروژه شود، نه بعد از ساخت سایت.</description>
+      <enclosure url="https://xamir13.github.io/api/og?title=%D8%A7%D9%85%D9%86%DB%8C%D8%AA+%D9%88%D8%A8+%D8%B1%D8%A7+%D9%86%D8%A8%D8%A7%DB%8C%D8%AF+%D8%A8%D8%B9%D8%AF+%D8%A7%D8%B2+%D8%B3%D8%A7%D8%AE%D8%AA+%D8%B3%D8%A7%DB%8C%D8%AA+%D8%B4%D8%B1%D9%88%D8%B9+%DA%A9%D8%B1%D8%AF&amp;chip=%D8%A7%D9%85%D9%86%DB%8C%D8%AA&amp;date=%DB%B4+%D8%AA%DB%8C%D8%B1+%DB%B1%DB%B4%DB%B0%DB%B5&amp;v=1xfpbyo" type="image/png" length="0" />
+      <category>امنیت</category>
+      <category>Web Security</category>
+      <category>Authentication</category>
+      <category>Authorization</category>
+      <category>API</category>
+      <category>Backend</category>
+      <pubDate>Thu, 25 Jun 2026 08:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Flask یا FastAPI؟ انتخاب Backend مناسب برای پروژه واقعی</title>
+      <link>https://xamir13.github.io/blog/flask-vs-fastapi-choosing-backend</link>
+      <guid isPermaLink="true">https://xamir13.github.io/blog/flask-vs-fastapi-choosing-backend</guid>
+      <description>Flask یا FastAPI؟ مقایسه‌ای منصفانه برای انتخاب Backend مناسب پروژه‌ی واقعی؛ از انعطاف معماری تا مستندسازی خودکار API.</description>
+      <enclosure url="https://xamir13.github.io/api/og?title=Flask+%DB%8C%D8%A7+FastAPI%D8%9F+%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8+Backend+%D9%85%D9%86%D8%A7%D8%B3%D8%A8+%D8%A8%D8%B1%D8%A7%DB%8C+%D9%BE%D8%B1%D9%88%DA%98%D9%87+%D9%88%D8%A7%D9%82%D8%B9%DB%8C&amp;chip=Backend&amp;date=%DB%B2%DB%B1+%D8%AE%D8%B1%D8%AF%D8%A7%D8%AF+%DB%B1%DB%B4%DB%B0%DB%B5&amp;v=1hu4ni5" type="image/png" length="0" />
+      <category>Backend</category>
+      <category>Python</category>
+      <category>Flask</category>
+      <category>FastAPI</category>
+      <category>Backend</category>
+      <category>API</category>
+      <pubDate>Thu, 11 Jun 2026 08:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>چرا Debugging یکی از مهم‌ترین مهارت‌های یک برنامه‌نویس است؟</title>
+      <link>https://xamir13.github.io/blog/why-debugging-matters</link>
+      <guid isPermaLink="true">https://xamir13.github.io/blog/why-debugging-matters</guid>
+      <description>همه پروژه‌ها Bug دارند؛ تفاوت حرفه‌ای‌ها در نحوه‌ی برخورد با Bug است. از خواندن خطا تا بازتولید و ایزوله‌کردن مسئله.</description>
+      <enclosure url="https://xamir13.github.io/api/og?title=%DA%86%D8%B1%D8%A7+Debugging+%DB%8C%DA%A9%DB%8C+%D8%A7%D8%B2+%D9%85%D9%87%D9%85%E2%80%8C%D8%AA%D8%B1%DB%8C%D9%86+%D9%85%D9%87%D8%A7%D8%B1%D8%AA%E2%80%8C%D9%87%D8%A7%DB%8C+%DB%8C%DA%A9+%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87%E2%80%8C%D9%86%D9%88%DB%8C%D8%B3+%D8%A7%D8%B3%D8%AA%D8%9F&amp;chip=%D9%85%D9%87%D8%A7%D8%B1%D8%AA%E2%80%8C%D9%87%D8%A7%DB%8C+%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87%E2%80%8C%D9%86%D9%88%DB%8C%D8%B3%DB%8C&amp;date=%DB%B7+%D8%AE%D8%B1%D8%AF%D8%A7%D8%AF+%DB%B1%DB%B4%DB%B0%DB%B5&amp;v=myq6ow" type="image/png" length="0" />
+      <category>مهارت‌های برنامه‌نویسی</category>
+      <category>Debugging</category>
+      <category>Error</category>
+      <category>Programming</category>
+      <category>Problem Solving</category>
+      <pubDate>Thu, 28 May 2026 08:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>چرا سرعت توسعه بدون کیفیت می‌تواند خطرناک باشد؟</title>
+      <link>https://xamir13.github.io/blog/speed-without-quality-is-dangerous</link>
+      <guid isPermaLink="true">https://xamir13.github.io/blog/speed-without-quality-is-dangerous</guid>
+      <description>سرعت اولیه ممکن است هزینه‌ی آینده را افزایش دهد؛ درباره Technical Debt و پیوند سرعت تولید کد با کیفیت و امنیت.</description>
+      <enclosure url="https://xamir13.github.io/api/og?title=%DA%86%D8%B1%D8%A7+%D8%B3%D8%B1%D8%B9%D8%AA+%D8%AA%D9%88%D8%B3%D8%B9%D9%87+%D8%A8%D8%AF%D9%88%D9%86+%DA%A9%DB%8C%D9%81%DB%8C%D8%AA+%D9%85%DB%8C%E2%80%8C%D8%AA%D9%88%D8%A7%D9%86%D8%AF+%D8%AE%D8%B7%D8%B1%D9%86%D8%A7%DA%A9+%D8%A8%D8%A7%D8%B4%D8%AF%D8%9F&amp;chip=%D9%85%D9%87%D9%86%D8%AF%D8%B3%DB%8C+%D9%86%D8%B1%D9%85%E2%80%8C%D8%A7%D9%81%D8%B2%D8%A7%D8%B1&amp;date=%DB%B2%DB%B4+%D8%A7%D8%B1%D8%AF%DB%8C%D8%A8%D9%87%D8%B4%D8%AA+%DB%B1%DB%B4%DB%B0%DB%B5&amp;v=kwifbc" type="image/png" length="0" />
+      <category>مهندسی نرم‌افزار</category>
+      <category>Software Quality</category>
+      <category>AI</category>
+      <category>Technical Debt</category>
+      <category>Development</category>
+      <pubDate>Thu, 14 May 2026 08:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>برنامه‌نویس آینده چه مهارت‌هایی باید داشته باشد؟</title>
+      <link>https://xamir13.github.io/blog/future-programmer-skills</link>
+      <guid isPermaLink="true">https://xamir13.github.io/blog/future-programmer-skills</guid>
+      <description>از یادگیری عمیق یک زبان تا امنیت و همکاری با AI؛ مهارت‌هایی که برنامه‌نویس آینده به آن‌ها نیاز دارد و با تغییر Frameworkها ارزش خود را حفظ می‌کنند.</description>
+      <enclosure url="https://xamir13.github.io/api/og?title=%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87%E2%80%8C%D9%86%D9%88%DB%8C%D8%B3+%D8%A2%DB%8C%D9%86%D8%AF%D9%87+%DA%86%D9%87+%D9%85%D9%87%D8%A7%D8%B1%D8%AA%E2%80%8C%D9%87%D8%A7%DB%8C%DB%8C+%D8%A8%D8%A7%DB%8C%D8%AF+%D8%AF%D8%A7%D8%B4%D8%AA%D9%87+%D8%A8%D8%A7%D8%B4%D8%AF%D8%9F&amp;chip=%D8%A2%DB%8C%D9%86%D8%AF%D9%87+%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87%E2%80%8C%D9%86%D9%88%DB%8C%D8%B3%DB%8C&amp;date=%DB%B1%DB%B0+%D8%A7%D8%B1%D8%AF%DB%8C%D8%A8%D9%87%D8%B4%D8%AA+%DB%B1%DB%B4%DB%B0%DB%B5&amp;v=bb1cx" type="image/png" length="0" />
+      <category>آینده برنامه‌نویسی</category>
+      <category>Future of Programming</category>
+      <category>AI</category>
+      <category>Full Stack</category>
+      <category>Career</category>
+      <category>Developer</category>
+      <pubDate>Thu, 30 Apr 2026 08:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>مهندسی پرامپت برای برنامه‌نویس‌ها؛ چگونه از AI کد بهتر بگیریم؟</title>
+      <link>https://xamir13.github.io/blog/prompt-engineering-for-developers</link>
+      <guid isPermaLink="true">https://xamir13.github.io/blog/prompt-engineering-for-developers</guid>
+      <description>چرا یک پرامپت مبهم به کد بی‌کیفیت می‌رسد و یک پرامپت حرفه‌ای چگونه خروجی قابل بررسی می‌سازد؛ اجزای پرامپت اثربخش، نقش Context و روش بررسی کد تولیدشده با AI.</description>
+      <enclosure url="https://xamir13.github.io/api/og?title=%D9%85%D9%87%D9%86%D8%AF%D8%B3%DB%8C+%D9%BE%D8%B1%D8%A7%D9%85%D9%BE%D8%AA+%D8%A8%D8%B1%D8%A7%DB%8C+%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87%E2%80%8C%D9%86%D9%88%DB%8C%D8%B3%E2%80%8C%D9%87%D8%A7%D8%9B+%DA%86%DA%AF%D9%88%D9%86%D9%87+%D8%A7%D8%B2+AI+%DA%A9%D8%AF+%D8%A8%D9%87%D8%AA%D8%B1+%D8%A8%DA%AF%DB%8C%D8%B1%DB%8C%D9%85%D8%9F&amp;chip=%D9%87%D9%88%D8%B4+%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C&amp;date=%DB%B2%DB%B7+%D9%81%D8%B1%D9%88%D8%B1%D8%AF%DB%8C%D9%86+%DB%B1%DB%B4%DB%B0%DB%B5&amp;v=lt0dwe" type="image/png" length="0" />
+      <category>هوش مصنوعی</category>
+      <category>AI</category>
+      <category>Prompt Engineering</category>
+      <category>AI Coding</category>
+      <category>Workflow</category>
+      <pubDate>Thu, 16 Apr 2026 08:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Coding Agent چیست و چه تفاوتی با چت‌بات معمولی دارد؟</title>
+      <link>https://xamir13.github.io/blog/coding-agent-vs-chatbot</link>
+      <guid isPermaLink="true">https://xamir13.github.io/blog/coding-agent-vs-chatbot</guid>
+      <description>از دستیار متنی تا همکاری فعال در پروژه؛ مروری بر تفاوت Coding Agent و چت‌بات معمولی، چرخه‌ی کار Agentها، مزایا، خطرها و اصول استفاده‌ی حرفه‌ای از آن‌ها.</description>
+      <enclosure url="https://xamir13.github.io/api/og?title=Coding+Agent+%DA%86%DB%8C%D8%B3%D8%AA+%D9%88+%DA%86%D9%87+%D8%AA%D9%81%D8%A7%D9%88%D8%AA%DB%8C+%D8%A8%D8%A7+%DA%86%D8%AA%E2%80%8C%D8%A8%D8%A7%D8%AA+%D9%85%D8%B9%D9%85%D9%88%D9%84%DB%8C+%D8%AF%D8%A7%D8%B1%D8%AF%D8%9F&amp;chip=AI+Agents&amp;date=%DB%B1%DB%B3+%D9%81%D8%B1%D9%88%D8%B1%D8%AF%DB%8C%D9%86+%DB%B1%DB%B4%DB%B0%DB%B5&amp;v=1vcxike" type="image/png" length="0" />
+      <category>AI Agents</category>
+      <category>AI Agents</category>
+      <category>AI</category>
+      <category>Developer</category>
+      <category>Automation</category>
+      <pubDate>Thu, 02 Apr 2026 08:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>MCP چیست و چرا در حال تغییر شیوه کار ابزارهای هوش مصنوعی است؟</title>
+      <link>https://xamir13.github.io/blog/what-is-mcp-protocol</link>
+      <guid isPermaLink="true">https://xamir13.github.io/blog/what-is-mcp-protocol</guid>
+      <description>MCP یا Model Context Protocol روش استاندارد اتصال مدل‌ها و Agentها به ابزارها و منابع بیرونی است؛ در این نوشته با معماری، کاربردها و نکات امنیتی آن آشنا می‌شویم.</description>
+      <enclosure url="https://xamir13.github.io/api/og?title=MCP+%DA%86%DB%8C%D8%B3%D8%AA+%D9%88+%DA%86%D8%B1%D8%A7+%D8%AF%D8%B1+%D8%AD%D8%A7%D9%84+%D8%AA%D8%BA%DB%8C%DB%8C%D8%B1+%D8%B4%DB%8C%D9%88%D9%87+%DA%A9%D8%A7%D8%B1+%D8%A7%D8%A8%D8%B2%D8%A7%D8%B1%D9%87%D8%A7%DB%8C+%D9%87%D9%88%D8%B4+%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C+%D8%A7%D8%B3%D8%AA%D8%9F&amp;chip=AI+Infrastructure&amp;date=%DB%B2%DB%B8+%D8%A7%D8%B3%D9%81%D9%86%D8%AF+%DB%B1%DB%B4%DB%B0%DB%B4&amp;v=1kuy5bd" type="image/png" length="0" />
+      <category>AI Infrastructure</category>
+      <category>MCP</category>
+      <category>AI Infrastructure</category>
+      <category>AI Agents</category>
+      <category>Integration</category>
+      <pubDate>Thu, 19 Mar 2026 08:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>آیا تولید کد بیشتر با AI واقعاً یعنی توسعه سریع‌تر؟</title>
+      <link>https://xamir13.github.io/blog/does-more-code-mean-faster-development</link>
+      <guid isPermaLink="true">https://xamir13.github.io/blog/does-more-code-mean-faster-development</guid>
+      <description>خط کد بیشتر به‌خودی‌خود یعنی پیشرفت بیشتر؟ مروری بر تفاوت سرعت ظاهری و سرعت واقعی، بدهی فنی و معیارهایی که برای سنجش توسعه‌ی سریع و قابل اعتماد مهم‌ترند.</description>
+      <enclosure url="https://xamir13.github.io/api/og?title=%D8%A2%DB%8C%D8%A7+%D8%AA%D9%88%D9%84%DB%8C%D8%AF+%DA%A9%D8%AF+%D8%A8%DB%8C%D8%B4%D8%AA%D8%B1+%D8%A8%D8%A7+AI+%D9%88%D8%A7%D9%82%D8%B9%D8%A7%D9%8B+%DB%8C%D8%B9%D9%86%DB%8C+%D8%AA%D9%88%D8%B3%D8%B9%D9%87+%D8%B3%D8%B1%DB%8C%D8%B9%E2%80%8C%D8%AA%D8%B1%D8%9F&amp;chip=AI+%D9%88+%DA%A9%DB%8C%D9%81%DB%8C%D8%AA&amp;date=%DB%B1%DB%B4+%D8%A7%D8%B3%D9%81%D9%86%D8%AF+%DB%B1%DB%B4%DB%B0%DB%B4&amp;v=rdbgq0" type="image/png" length="0" />
+      <category>AI و کیفیت</category>
+      <category>AI</category>
+      <category>کیفیت نرم‌افزار</category>
+      <category>Technical Debt</category>
+      <category>Developer</category>
+      <pubDate>Thu, 05 Mar 2026 08:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>چگونه یک پروژه را به AI Agent بسپاریم بدون اینکه کنترل کد را از دست بدهیم؟</title>
+      <link>https://xamir13.github.io/blog/delegate-project-to-ai-agent-safely</link>
+      <guid isPermaLink="true">https://xamir13.github.io/blog/delegate-project-to-ai-agent-safely</guid>
+      <description>سپردن پروژه به Agent بدون از دست دادن کنترل کد ممکن است؛ با شناخت وضعیت پروژه، تقسیم وظیفه به مراحل کوچک، محدودیت‌های صریح و بررسی دقیق تغییرات.</description>
+      <enclosure url="https://xamir13.github.io/api/og?title=%DA%86%DA%AF%D9%88%D9%86%D9%87+%DB%8C%DA%A9+%D9%BE%D8%B1%D9%88%DA%98%D9%87+%D8%B1%D8%A7+%D8%A8%D9%87+AI+Agent+%D8%A8%D8%B3%D9%BE%D8%A7%D8%B1%DB%8C%D9%85+%D8%A8%D8%AF%D9%88%D9%86+%D8%A7%DB%8C%D9%86%DA%A9%D9%87+%DA%A9%D9%86%D8%AA%D8%B1%D9%84+%DA%A9%D8%AF+%D8%B1%D8%A7+%D8%A7%D8%B2+%D8%AF%D8%B3%D8%AA+%D8%A8%D8%AF%D9%87%DB%8C%D9%85%D8%9F&amp;chip=Workflow&amp;date=%DB%B3%DB%B0+%D8%A8%D9%87%D9%85%D9%86+%DB%B1%DB%B4%DB%B0%DB%B4&amp;v=1bu3su" type="image/png" length="0" />
+      <category>Workflow</category>
+      <category>Workflow</category>
+      <category>AI Agents</category>
+      <category>Git</category>
+      <category>Best Practices</category>
+      <pubDate>Thu, 19 Feb 2026 08:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>معماری تمیز در پروژه‌های فرانت‌اند؛ از فایل‌های شلوغ تا ساختار قابل نگهداری</title>
+      <link>https://xamir13.github.io/blog/clean-frontend-architecture</link>
+      <guid isPermaLink="true">https://xamir13.github.io/blog/clean-frontend-architecture</guid>
+      <description>از فایل‌های شلوغ تا ساختاری قابل نگهداری؛ تفکیک مسئولیت‌ها، مفهوم Component، جداسازی منطق و پرهیز از پیچیدگی غیرضروری در پروژه‌های فرانت‌اند.</description>
+      <enclosure url="https://xamir13.github.io/api/og?title=%D9%85%D8%B9%D9%85%D8%A7%D8%B1%DB%8C+%D8%AA%D9%85%DB%8C%D8%B2+%D8%AF%D8%B1+%D9%BE%D8%B1%D9%88%DA%98%D9%87%E2%80%8C%D9%87%D8%A7%DB%8C+%D9%81%D8%B1%D8%A7%D9%86%D8%AA%E2%80%8C%D8%A7%D9%86%D8%AF%D8%9B+%D8%A7%D8%B2+%D9%81%D8%A7%DB%8C%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C+%D8%B4%D9%84%D9%88%D8%BA+%D8%AA%D8%A7+%D8%B3%D8%A7%D8%AE%D8%AA%D8%A7%D8%B1+%D9%82%D8%A7%D8%A8%D9%84+%D9%86%DA%AF%D9%87%D8%AF%D8%A7%D8%B1%DB%8C&amp;chip=Frontend&amp;date=%DB%B1%DB%B6+%D8%A8%D9%87%D9%85%D9%86+%DB%B1%DB%B4%DB%B0%DB%B4&amp;v=1leupzo" type="image/png" length="0" />
+      <category>Frontend</category>
+      <category>Frontend</category>
+      <category>Architecture</category>
+      <category>Component</category>
+      <category>JavaScript</category>
+      <pubDate>Thu, 05 Feb 2026 08:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>JavaScript در مرورگر دقیقاً چگونه اجرا می‌شود؟</title>
+      <link>https://xamir13.github.io/blog/how-javascript-runs-in-browser</link>
+      <guid isPermaLink="true">https://xamir13.github.io/blog/how-javascript-runs-in-browser</guid>
+      <description>Call Stack، Promise و Event Loop چگونه کار می‌کنند؟ درک نحوه‌ی اجرای JavaScript در مرورگر برای طراحی برنامه‌های تعاملی و غیرهم‌زمان بهتر.</description>
+      <enclosure url="https://xamir13.github.io/api/og?title=JavaScript+%D8%AF%D8%B1+%D9%85%D8%B1%D9%88%D8%B1%DA%AF%D8%B1+%D8%AF%D9%82%DB%8C%D9%82%D8%A7%D9%8B+%DA%86%DA%AF%D9%88%D9%86%D9%87+%D8%A7%D8%AC%D8%B1%D8%A7+%D9%85%DB%8C%E2%80%8C%D8%B4%D9%88%D8%AF%D8%9F&amp;chip=JavaScript&amp;date=%DB%B2+%D8%A8%D9%87%D9%85%D9%86+%DB%B1%DB%B4%DB%B0%DB%B4&amp;v=12hsh2o" type="image/png" length="0" />
+      <category>JavaScript</category>
+      <category>JavaScript</category>
+      <category>Event Loop</category>
+      <category>Async</category>
+      <category>Browser</category>
+      <pubDate>Thu, 22 Jan 2026 08:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>چرا سایت کند است؟ راهنمای عمیق بهینه‌سازی عملکرد وب</title>
+      <link>https://xamir13.github.io/blog/why-is-website-slow</link>
+      <guid isPermaLink="true">https://xamir13.github.io/blog/why-is-website-slow</guid>
+      <description>تصاویر سنگین، JavaScript اضافه، فونت‌های متعدد و مشکلات سرور؛ راهنمای یافتن علت کندی سایت و بهینه‌سازی بر اساس Core Web Vitals.</description>
+      <enclosure url="https://xamir13.github.io/api/og?title=%DA%86%D8%B1%D8%A7+%D8%B3%D8%A7%DB%8C%D8%AA+%DA%A9%D9%86%D8%AF+%D8%A7%D8%B3%D8%AA%D8%9F+%D8%B1%D8%A7%D9%87%D9%86%D9%85%D8%A7%DB%8C+%D8%B9%D9%85%DB%8C%D9%82+%D8%A8%D9%87%DB%8C%D9%86%D9%87%E2%80%8C%D8%B3%D8%A7%D8%B2%DB%8C+%D8%B9%D9%85%D9%84%DA%A9%D8%B1%D8%AF+%D9%88%D8%A8&amp;chip=Performance&amp;date=%DB%B1%DB%B8+%D8%AF%DB%8C+%DB%B1%DB%B4%DB%B0%DB%B4&amp;v=1ry3htn" type="image/png" length="0" />
+      <category>Performance</category>
+      <category>Performance</category>
+      <category>Core Web Vitals</category>
+      <category>بهینه‌سازی</category>
+      <category>Frontend</category>
+      <pubDate>Thu, 08 Jan 2026 08:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>دسترسی‌پذیری وب؛ چگونه سایتی بسازیم که همه بتوانند از آن استفاده کنند؟</title>
+      <link>https://xamir13.github.io/blog/web-accessibility-for-everyone</link>
+      <guid isPermaLink="true">https://xamir13.github.io/blog/web-accessibility-for-everyone</guid>
+      <description>سایت خوب برای همه قابل استفاده است؛ از HTML معنایی و دسترسی با صفحه‌کلید تا فرم‌های قابل فهم، کنتراست رنگ و تست دسترسی‌پذیری.</description>
+      <enclosure url="https://xamir13.github.io/api/og?title=%D8%AF%D8%B3%D8%AA%D8%B1%D8%B3%DB%8C%E2%80%8C%D9%BE%D8%B0%DB%8C%D8%B1%DB%8C+%D9%88%D8%A8%D8%9B+%DA%86%DA%AF%D9%88%D9%86%D9%87+%D8%B3%D8%A7%DB%8C%D8%AA%DB%8C+%D8%A8%D8%B3%D8%A7%D8%B2%DB%8C%D9%85+%DA%A9%D9%87+%D9%87%D9%85%D9%87+%D8%A8%D8%AA%D9%88%D8%A7%D9%86%D9%86%D8%AF+%D8%A7%D8%B2+%D8%A2%D9%86+%D8%A7%D8%B3%D8%AA%D9%81%D8%A7%D8%AF%D9%87+%DA%A9%D9%86%D9%86%D8%AF%D8%9F&amp;chip=Accessibility&amp;date=%DB%B4+%D8%AF%DB%8C+%DB%B1%DB%B4%DB%B0%DB%B4&amp;v=547824" type="image/png" length="0" />
+      <category>Accessibility</category>
+      <category>Accessibility</category>
+      <category>HTML</category>
+      <category>UX</category>
+      <category>استانداردهای وب</category>
+      <pubDate>Thu, 25 Dec 2025 08:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>امنیت فرانت‌اند؛ چه اطلاعاتی را نباید هرگز به مرورگر بسپاریم؟</title>
+      <link>https://xamir13.github.io/blog/frontend-security-secrets</link>
+      <guid isPermaLink="true">https://xamir13.github.io/blog/frontend-security-secrets</guid>
+      <description>مرورگر مرز اعتماد نیست؛ چرا Secretها، تصمیم‌های امنیتی و اعتبارسنجی هرگز نباید فقط به فرانت‌اند سپرده شوند و XSS چگونه شکل می‌گیرد.</description>
+      <enclosure url="https://xamir13.github.io/api/og?title=%D8%A7%D9%85%D9%86%DB%8C%D8%AA+%D9%81%D8%B1%D8%A7%D9%86%D8%AA%E2%80%8C%D8%A7%D9%86%D8%AF%D8%9B+%DA%86%D9%87+%D8%A7%D8%B7%D9%84%D8%A7%D8%B9%D8%A7%D8%AA%DB%8C+%D8%B1%D8%A7+%D9%86%D8%A8%D8%A7%DB%8C%D8%AF+%D9%87%D8%B1%DA%AF%D8%B2+%D8%A8%D9%87+%D9%85%D8%B1%D9%88%D8%B1%DA%AF%D8%B1+%D8%A8%D8%B3%D9%BE%D8%A7%D8%B1%DB%8C%D9%85%D8%9F&amp;chip=%D8%A7%D9%85%D9%86%DB%8C%D8%AA+%D9%88%D8%A8&amp;date=%DB%B2%DB%B0+%D8%A2%D8%B0%D8%B1+%DB%B1%DB%B4%DB%B0%DB%B4&amp;v=l98kd" type="image/png" length="0" />
+      <category>امنیت وب</category>
+      <category>امنیت وب</category>
+      <category>XSS</category>
+      <category>Security</category>
+      <category>Frontend</category>
+      <pubDate>Thu, 11 Dec 2025 08:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>REST API چیست و چگونه یک API حرفه‌ای طراحی کنیم؟</title>
+      <link>https://xamir13.github.io/blog/rest-api-design</link>
+      <guid isPermaLink="true">https://xamir13.github.io/blog/rest-api-design</guid>
+      <description>از متدهای HTTP و Status Codeها تا ساختار پاسخ منظم و صفحه‌بندی؛ اصول طراحی یک REST API حرفه‌ای با قرارداد مشخص.</description>
+      <enclosure url="https://xamir13.github.io/api/og?title=REST+API+%DA%86%DB%8C%D8%B3%D8%AA+%D9%88+%DA%86%DA%AF%D9%88%D9%86%D9%87+%DB%8C%DA%A9+API+%D8%AD%D8%B1%D9%81%D9%87%E2%80%8C%D8%A7%DB%8C+%D8%B7%D8%B1%D8%A7%D8%AD%DB%8C+%DA%A9%D9%86%DB%8C%D9%85%D8%9F&amp;chip=Backend&amp;date=%DB%B6+%D8%A2%D8%B0%D8%B1+%DB%B1%DB%B4%DB%B0%DB%B4&amp;v=1rybpzb" type="image/png" length="0" />
+      <category>Backend</category>
+      <category>Backend</category>
+      <category>REST</category>
+      <category>API</category>
+      <category>HTTP</category>
+      <pubDate>Thu, 27 Nov 2025 08:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>SQL یا NoSQL؛ کدام پایگاه داده برای پروژه ما مناسب‌تر است؟</title>
+      <link>https://xamir13.github.io/blog/sql-vs-nosql</link>
+      <guid isPermaLink="true">https://xamir13.github.io/blog/sql-vs-nosql</guid>
+      <description>پایگاه داده رابطه‌ای یا NoSQL؟ معیارهای انتخاب مانند روابط داده‌ها، تراکنش‌ها، شکل داده‌ها و مقیاس‌پذیری را مرور می‌کنیم تا انتخاب آگاهانه‌تری داشته باشید.</description>
+      <enclosure url="https://xamir13.github.io/api/og?title=SQL+%DB%8C%D8%A7+NoSQL%D8%9B+%DA%A9%D8%AF%D8%A7%D9%85+%D9%BE%D8%A7%DB%8C%DA%AF%D8%A7%D9%87+%D8%AF%D8%A7%D8%AF%D9%87+%D8%A8%D8%B1%D8%A7%DB%8C+%D9%BE%D8%B1%D9%88%DA%98%D9%87+%D9%85%D8%A7+%D9%85%D9%86%D8%A7%D8%B3%D8%A8%E2%80%8C%D8%AA%D8%B1+%D8%A7%D8%B3%D8%AA%D8%9F&amp;chip=Database&amp;date=%DB%B2%DB%B2+%D8%A2%D8%A8%D8%A7%D9%86+%DB%B1%DB%B4%DB%B0%DB%B4&amp;v=7837c9" type="image/png" length="0" />
+      <category>Database</category>
+      <category>Database</category>
+      <category>SQL</category>
+      <category>NoSQL</category>
+      <category>Backend</category>
+      <pubDate>Thu, 13 Nov 2025 08:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Database Index چیست و چرا می‌تواند جست‌وجو را سریع‌تر کند؟</title>
+      <link>https://xamir13.github.io/blog/database-index-explained</link>
+      <guid isPermaLink="true">https://xamir13.github.io/blog/database-index-explained</guid>
+      <description>Index مانند فهرست کتاب جست‌وجو را سریع می‌کند، اما همیشه هم خوب نیست؛ با ساختار Index، هزینه‌های آن و خواندن Query Plan آشنا می‌شویم.</description>
+      <enclosure url="https://xamir13.github.io/api/og?title=Database+Index+%DA%86%DB%8C%D8%B3%D8%AA+%D9%88+%DA%86%D8%B1%D8%A7+%D9%85%DB%8C%E2%80%8C%D8%AA%D9%88%D8%A7%D9%86%D8%AF+%D8%AC%D8%B3%D8%AA%E2%80%8C%D9%88%D8%AC%D9%88+%D8%B1%D8%A7+%D8%B3%D8%B1%DB%8C%D8%B9%E2%80%8C%D8%AA%D8%B1+%DA%A9%D9%86%D8%AF%D8%9F&amp;chip=Database+Performance&amp;date=%DB%B8+%D8%A2%D8%A8%D8%A7%D9%86+%DB%B1%DB%B4%DB%B0%DB%B4&amp;v=kuce1a" type="image/png" length="0" />
+      <category>Database Performance</category>
+      <category>Database</category>
+      <category>Index</category>
+      <category>Performance</category>
+      <category>SQL</category>
+      <pubDate>Thu, 30 Oct 2025 08:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>احراز هویت مدرن در وب؛ Session، JWT و Refresh Token</title>
+      <link>https://xamir13.github.io/blog/modern-web-authentication</link>
+      <guid isPermaLink="true">https://xamir13.github.io/blog/modern-web-authentication</guid>
+      <description>Authentication و Authorization چه تفاوتی دارند؟ مروری بر مدل Session، ساختار JWT، نقش Refresh Token و نکات امنیتی احراز هویت مدرن.</description>
+      <enclosure url="https://xamir13.github.io/api/og?title=%D8%A7%D8%AD%D8%B1%D8%A7%D8%B2+%D9%87%D9%88%DB%8C%D8%AA+%D9%85%D8%AF%D8%B1%D9%86+%D8%AF%D8%B1+%D9%88%D8%A8%D8%9B+Session%D8%8C+JWT+%D9%88+Refresh+Token&amp;chip=Authentication&amp;date=%DB%B2%DB%B4+%D9%85%D9%87%D8%B1+%DB%B1%DB%B4%DB%B0%DB%B4&amp;v=1udhvfi" type="image/png" length="0" />
+      <category>Authentication</category>
+      <category>Authentication</category>
+      <category>JWT</category>
+      <category>Session</category>
+      <category>Security</category>
+      <pubDate>Thu, 16 Oct 2025 08:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>چگونه یک سیستم آپلود فایل امن بسازیم؟</title>
+      <link>https://xamir13.github.io/blog/secure-file-upload</link>
+      <guid isPermaLink="true">https://xamir13.github.io/blog/secure-file-upload</guid>
+      <description>آپلود فایل یکی از حساس‌ترین قابلیت‌های وب است؛ از محدودیت اندازه و بررسی نوع واقعی فایل تا نام‌گذاری امن، کنترل دسترسی و ثبت رخدادها.</description>
+      <enclosure url="https://xamir13.github.io/api/og?title=%DA%86%DA%AF%D9%88%D9%86%D9%87+%DB%8C%DA%A9+%D8%B3%DB%8C%D8%B3%D8%AA%D9%85+%D8%A2%D9%BE%D9%84%D9%88%D8%AF+%D9%81%D8%A7%DB%8C%D9%84+%D8%A7%D9%85%D9%86+%D8%A8%D8%B3%D8%A7%D8%B2%DB%8C%D9%85%D8%9F&amp;chip=Flask+%D9%88+%D8%A7%D9%85%D9%86%DB%8C%D8%AA&amp;date=%DB%B1%DB%B0+%D9%85%D9%87%D8%B1+%DB%B1%DB%B4%DB%B0%DB%B4&amp;v=1hqnh7x" type="image/png" length="0" />
+      <category>Flask و امنیت</category>
+      <category>Flask</category>
+      <category>امنیت وب</category>
+      <category>Backend</category>
+      <category>File Upload</category>
+      <pubDate>Thu, 02 Oct 2025 08:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>تست‌نویسی از صفر؛ Unit، Integration و End-to-End چه تفاوتی دارند؟</title>
+      <link>https://xamir13.github.io/blog/testing-unit-integration-e2e</link>
+      <guid isPermaLink="true">https://xamir13.github.io/blog/testing-unit-integration-e2e</guid>
+      <description>Unit، Integration و End-to-End چه تفاوتی دارند و هر کدام چه چیزی را بررسی می‌کنند؟ ویژگی‌های تست خوب و اهمیت بیشتر تست در دوران تولید کد با AI.</description>
+      <enclosure url="https://xamir13.github.io/api/og?title=%D8%AA%D8%B3%D8%AA%E2%80%8C%D9%86%D9%88%DB%8C%D8%B3%DB%8C+%D8%A7%D8%B2+%D8%B5%D9%81%D8%B1%D8%9B+Unit%D8%8C+Integration+%D9%88+End-to-End+%DA%86%D9%87+%D8%AA%D9%81%D8%A7%D9%88%D8%AA%DB%8C+%D8%AF%D8%A7%D8%B1%D9%86%D8%AF%D8%9F&amp;chip=Testing&amp;date=%DB%B2%DB%B7+%D8%B4%D9%87%D8%B1%DB%8C%D9%88%D8%B1+%DB%B1%DB%B4%DB%B0%DB%B4&amp;v=5q5e5u" type="image/png" length="0" />
+      <category>Testing</category>
+      <category>Testing</category>
+      <category>Unit Test</category>
+      <category>Integration</category>
+      <category>E2E</category>
+      <pubDate>Thu, 18 Sep 2025 08:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Docker چیست و چرا توسعه‌دهنده باید کانتینرها را بشناسد؟</title>
+      <link>https://xamir13.github.io/blog/what-is-docker</link>
+      <guid isPermaLink="true">https://xamir13.github.io/blog/what-is-docker</guid>
+      <description>Image و Container چه تفاوتی دارند؟ چرا Docker محیط‌های توسعه را یکدست می‌کند و Dockerfile چگونه این فرایند را توصیف می‌کند.</description>
+      <enclosure url="https://xamir13.github.io/api/og?title=Docker+%DA%86%DB%8C%D8%B3%D8%AA+%D9%88+%DA%86%D8%B1%D8%A7+%D8%AA%D9%88%D8%B3%D8%B9%D9%87%E2%80%8C%D8%AF%D9%87%D9%86%D8%AF%D9%87+%D8%A8%D8%A7%DB%8C%D8%AF+%DA%A9%D8%A7%D9%86%D8%AA%DB%8C%D9%86%D8%B1%D9%87%D8%A7+%D8%B1%D8%A7+%D8%A8%D8%B4%D9%86%D8%A7%D8%B3%D8%AF%D8%9F&amp;chip=DevOps&amp;date=%DB%B1%DB%B3+%D8%B4%D9%87%D8%B1%DB%8C%D9%88%D8%B1+%DB%B1%DB%B4%DB%B0%DB%B4&amp;v=mhiuq3" type="image/png" length="0" />
+      <category>DevOps</category>
+      <category>DevOps</category>
+      <category>Docker</category>
+      <category>Container</category>
+      <category>Deployment</category>
+      <pubDate>Thu, 04 Sep 2025 08:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>CI/CD چیست و چگونه انتشار نرم‌افزار را خودکار کنیم؟</title>
+      <link>https://xamir13.github.io/blog/what-is-ci-cd</link>
+      <guid isPermaLink="true">https://xamir13.github.io/blog/what-is-ci-cd</guid>
+      <description>از Continuous Integration تا Continuous Deployment؛ ساختار یک Pipeline نمونه، فایده‌های CI/CD و نکات مهم مدیریت Secretها و مجوزها.</description>
+      <enclosure url="https://xamir13.github.io/api/og?title=CI%2FCD+%DA%86%DB%8C%D8%B3%D8%AA+%D9%88+%DA%86%DA%AF%D9%88%D9%86%D9%87+%D8%A7%D9%86%D8%AA%D8%B4%D8%A7%D8%B1+%D9%86%D8%B1%D9%85%E2%80%8C%D8%A7%D9%81%D8%B2%D8%A7%D8%B1+%D8%B1%D8%A7+%D8%AE%D9%88%D8%AF%DA%A9%D8%A7%D8%B1+%DA%A9%D9%86%DB%8C%D9%85%D8%9F&amp;chip=DevOps&amp;date=%DB%B3%DB%B0+%D9%85%D8%B1%D8%AF%D8%A7%D8%AF+%DB%B1%DB%B4%DB%B0%DB%B4&amp;v=1x28ggp" type="image/png" length="0" />
+      <category>DevOps</category>
+      <category>DevOps</category>
+      <category>CI/CD</category>
+      <category>Automation</category>
+      <category>Deployment</category>
+      <pubDate>Thu, 21 Aug 2025 08:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>چگونه یک پروژه متن‌باز حرفه‌ای در GitHub بسازیم؟</title>
+      <link>https://xamir13.github.io/blog/professional-open-source-on-github</link>
+      <guid isPermaLink="true">https://xamir13.github.io/blog/professional-open-source-on-github</guid>
+      <description>قرار دادن کد در GitHub به‌تنهایی کافی نیست؛ README خوب، ساختار مرتب Repository، Issue و Pull Request، مجوز و امنیت Repository را مرور می‌کنیم.</description>
+      <enclosure url="https://xamir13.github.io/api/og?title=%DA%86%DA%AF%D9%88%D9%86%D9%87+%DB%8C%DA%A9+%D9%BE%D8%B1%D9%88%DA%98%D9%87+%D9%85%D8%AA%D9%86%E2%80%8C%D8%A8%D8%A7%D8%B2+%D8%AD%D8%B1%D9%81%D9%87%E2%80%8C%D8%A7%DB%8C+%D8%AF%D8%B1+GitHub+%D8%A8%D8%B3%D8%A7%D8%B2%DB%8C%D9%85%D8%9F&amp;chip=Git+%D9%88+GitHub&amp;date=%DB%B1%DB%B6+%D9%85%D8%B1%D8%AF%D8%A7%D8%AF+%DB%B1%DB%B4%DB%B0%DB%B4&amp;v=la5mo1" type="image/png" length="0" />
+      <category>Git و GitHub</category>
+      <category>Git</category>
+      <category>GitHub</category>
+      <category>متن‌باز</category>
+      <category>Docs</category>
+      <pubDate>Thu, 07 Aug 2025 08:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>از پروژه شخصی تا محصول واقعی؛ چه چیزهایی قبل از انتشار مهم‌اند؟</title>
+      <link>https://xamir13.github.io/blog/from-personal-project-to-production</link>
+      <guid isPermaLink="true">https://xamir13.github.io/blog/from-personal-project-to-production</guid>
+      <description>انتشار محصول، شروع مرحله‌ی جدید توسعه است؛ چک‌لیست امنیت، پشتیبان‌گیری، عملکرد، تجربه کاربر و مستندات پیش از عرضه‌ی واقعی پروژه.</description>
+      <enclosure url="https://xamir13.github.io/api/og?title=%D8%A7%D8%B2+%D9%BE%D8%B1%D9%88%DA%98%D9%87+%D8%B4%D8%AE%D8%B5%DB%8C+%D8%AA%D8%A7+%D9%85%D8%AD%D8%B5%D9%88%D9%84+%D9%88%D8%A7%D9%82%D8%B9%DB%8C%D8%9B+%DA%86%D9%87+%DA%86%DB%8C%D8%B2%D9%87%D8%A7%DB%8C%DB%8C+%D9%82%D8%A8%D9%84+%D8%A7%D8%B2+%D8%A7%D9%86%D8%AA%D8%B4%D8%A7%D8%B1+%D9%85%D9%87%D9%85%E2%80%8C%D8%A7%D9%86%D8%AF%D8%9F&amp;chip=Full+Stack&amp;date=%DB%B2+%D9%85%D8%B1%D8%AF%D8%A7%D8%AF+%DB%B1%DB%B4%DB%B0%DB%B4&amp;v=dkdnau" type="image/png" length="0" />
+      <category>Full Stack</category>
+      <category>Full Stack</category>
+      <category>Release</category>
+      <category>امنیت</category>
+      <category>چک‌لیست</category>
+      <pubDate>Thu, 24 Jul 2025 08:30:00 GMT</pubDate>
+    </item>
+  </channel>
+</rss>
