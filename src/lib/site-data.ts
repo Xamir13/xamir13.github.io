@@ -82,7 +82,6 @@ export const navItems: {
   { href: "#projects", label: "کارها", labelEn: "Work", icon: Lightbulb },
   { href: "/blog", label: "بلاگ", labelEn: "Blog", icon: FerrisWheel },
   { href: "#about", label: "درباره من", labelEn: "About Me", icon: User },
-  { href: "#learning-path", label: "مسیر یادگیری", labelEn: "Learning Path", icon: Route },
   { href: "/resume", label: "رزومه", labelEn: "Résumé", icon: Briefcase },
   { href: "#contact", label: "تماس", labelEn: "Contact", icon: AtSign },
 ];
