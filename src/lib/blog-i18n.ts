@@ -46,6 +46,9 @@ export function fmtNum(n: number, lang: Lang): string {
 /* ------------------------------------------------------------------ */
 
 const CATEGORY_EN: Record<string, string> = {
+  "معماری وب": "Web Architecture",
+  "زیرساخت و انتشار": "Infrastructure & Delivery",
+  "تجربه کاربری": "User Experience",
   "هوش مصنوعی و برنامه‌نویسی": "AI & Programming",
   "مهندسی نرم‌افزار": "Software Engineering",
   "مسیر برنامه‌نویسی": "The Coding Journey",
