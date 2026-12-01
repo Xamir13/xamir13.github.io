@@ -50,7 +50,7 @@ type CommandAction = {
   href?: string;
 };
 
-const STARTER_CODE = String.raw\`<!doctype html>
+const STARTER_CODE = String.raw`<!doctype html>
 <html lang="fa" dir="rtl">
 <head>
   <meta charset="UTF-8" />
@@ -104,7 +104,7 @@ const STARTER_CODE = String.raw\`<!doctype html>
     });
   </script>
 </body>
-</html>\`;
+</html>`;
 
 const commandIconClass =
   "flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-primary/15 bg-primary/[0.07] text-primary transition-colors group-hover:border-primary/35 group-hover:bg-primary/10";
