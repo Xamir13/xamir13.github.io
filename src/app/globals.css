@@ -1220,31 +1220,3 @@ html[data-boot-skip] .term-boot {
     cursor: auto;
   }
 }
-
-
-/* XCSS — Mesh Pan · Mint Fresh (homepage hero backdrop) */
-.hero-mesh-pan {
-  position: absolute;
-  inset: 0;
-  background:
-    radial-gradient(40% 40% at 18% 24%, #34d399aa 0%, transparent 100%),
-    radial-gradient(36% 36% at 82% 30%, #6ee7b7aa 0%, transparent 100%),
-    radial-gradient(42% 42% at 30% 82%, #6ee7b777 0%, transparent 100%),
-    radial-gradient(38% 38% at 76% 78%, #34d39977 0%, transparent 100%),
-    #0d0e15;
-  background-size: 160% 160%;
-  animation: hero-mesh-pan 16s ease-in-out infinite alternate;
-  opacity: 1;
-}
-
-@keyframes hero-mesh-pan {
-  from { background-position: 0% 0%; }
-  to { background-position: 100% 100%; }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .hero-mesh-pan {
-    animation: none;
-    background-position: 50% 50%;
-  }
-}
