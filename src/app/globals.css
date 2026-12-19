@@ -868,6 +868,73 @@ html.custom-cursor-active summary {
 }
 
 /* ============================================================
+   SKILLS / TECHNOLOGIES — geometric green sweep edge
+   The animated ring is masked to the card's own rounded rectangle:
+   it follows each card's real width, height and corner radius.
+   ============================================================ */
+@property --skill-edge-angle {
+  syntax: "<angle>";
+  initial-value: 0deg;
+  inherits: false;
+}
+
+@keyframes skill-edge-sweep {
+  to {
+    --skill-edge-angle: 360deg;
+  }
+}
+
+.skill-edge-hover .flip-face::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  padding: 1.5px;
+  border-radius: inherit;
+  background: conic-gradient(
+    from var(--skill-edge-angle),
+    hsl(var(--primary) / 0.98) 0deg 42deg,
+    transparent 62deg 298deg,
+    hsl(var(--primary) / 0.98) 318deg 360deg
+  );
+  -webkit-mask:
+    linear-gradient(#000 0 0) content-box,
+    linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask:
+    linear-gradient(#000 0 0) content-box,
+    linear-gradient(#000 0 0);
+  mask-composite: exclude;
+  opacity: 0;
+  pointer-events: none;
+  z-index: 4;
+  filter:
+    drop-shadow(0 0 3px hsl(var(--primary) / 0.72))
+    drop-shadow(0 0 11px hsl(var(--primary) / 0.28));
+  transition: opacity 280ms var(--ease-out-quart);
+  animation: skill-edge-sweep 1.45s linear infinite paused;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .tilt-scene.skill-edge-hover:hover .flip-face::after {
+    opacity: 1;
+    animation-play-state: running;
+  }
+}
+
+.tilt-scene.skill-edge-hover:focus-within .flip-face::after {
+  opacity: 1;
+  animation-play-state: running;
+}
+
+/* Reduced-motion users keep the green outline, without the rotation. */
+@media (prefers-reduced-motion: reduce) {
+  .skill-edge-hover .flip-face::after {
+    animation: none;
+    transition: none;
+  }
+}
+
+/* ============================================================
    10) TERMINAL BOOT — green developer-terminal loading screen
    Overlay is purely decorative (aria-hidden); the page renders
    and hydrates BEHIND it. Both language variants are rendered;
