@@ -143,18 +143,15 @@ export function Hero() {
         push={-22}
         backdropClassName="-inset-10"
         backdrop={
-          <div
-            className="h-full w-full bg-cover bg-center bg-no-repeat"
-            style={{ backgroundImage: `url(${withBase(profile.heroCover)})` }}
-          />
+          <div className="hero-mesh-pan h-full w-full" />
         }
       >
         <div className="relative flex min-h-[85vh] w-full flex-col items-center justify-center">
           <div
             className={cn(
               "absolute inset-0 z-0",
-              "bg-background/80 backdrop-blur-sm",
-              "dark:bg-black/70"
+              "bg-background/35 backdrop-blur-[2px]",
+              "dark:bg-black/40"
             )}
             aria-hidden="true"
           />
