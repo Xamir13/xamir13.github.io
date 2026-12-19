@@ -408,10 +408,11 @@ function TechFlipCard({ category }: { category: SkillCategory }) {
     /* Premium depth hover on the outer scene (flat tilt only — the inner
        flip scene owns preserve-3d, so no content layers here). */
     <TiltCard
-      className="h-[300px] w-full max-w-[320px]"
+      className="h-[300px] w-full max-w-[320px] skill-edge-hover"
       contentLift={0}
       maxTilt={4.5}
       lightClassName="rounded-xl"
+      glow
     >
     <div className="flip-scene h-full w-full">
       <div
