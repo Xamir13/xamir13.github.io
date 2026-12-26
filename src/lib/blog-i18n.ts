@@ -85,7 +85,7 @@ export function normalizeBlogCategory(category: string): string {
   for (const [normalized, values] of Object.entries(CATEGORY_GROUPS)) {
     if (normalized === category || values.includes(category)) return normalized;
   }
-  return "معماری و مهندسی نرم‌افزار";
+  return category;
 }
 
 const TAG_GROUPS: Record<string, RegExp[]> = {
