@@ -1,3 +1,5 @@
+import { aiBlogPosts } from "@/lib/blog-posts-ai";
+
 import {
   AtSign,
   BadgeHelp,
@@ -823,7 +825,7 @@ export type BlogPost = {
   content: string;
 };
 
-export const blogPosts: BlogPost[] = [
+const originalBlogPosts: BlogPost[] = [
   {
     slug: "react-server-client-components-practical-guide",
     title: "Server و Client Components در React و Next.js؛ مرز درست میان سرور و مرورگر",
@@ -3547,6 +3549,10 @@ Pull Request برای پیشنهاد تغییرات و بررسی آن‌ها پ
 `,
   },
 ];
+
+export const blogPosts: BlogPost[] = [...aiBlogPosts, ...originalBlogPosts].sort(
+  (a, b) => Date.parse(b.dateISO) - Date.parse(a.dateISO)
+);
 
 export function getPostBySlug(slug: string): BlogPost | undefined {
   return blogPosts.find((p) => p.slug === slug);
