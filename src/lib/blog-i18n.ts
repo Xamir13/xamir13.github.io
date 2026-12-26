@@ -90,31 +90,31 @@ export function normalizeBlogCategory(category: string): string {
 
 const TAG_GROUPS: Record<string, RegExp[]> = {
   "هوش مصنوعی و Agentها": [
-    /\bai\b|llm|agent|rag|embedding|prompt|mcp|a2a|model|inference|multimodal|token|context|tool calling|harness|eval|spec-driven|fine.?tuning|rerank|vector search|synthetic data/i,
+    /\bai\b|llm|agent|rag|embedding|prompt|mcp|a2a|model|inference|multimodal|token|context|tool calling|function calling|structured outputs|harness|eval|spec-driven|fine.?tuning|rerank|vector search|synthetic data|hybrid search|chunking|document processing|machine learning|golden dataset|dataset|orchestration|checkpointing|risk management|human oversight|streaming|fallback/i,
   ],
   "React و Next.js": [
     /react|next\.js|server components|client components|ssr|ssg|isr|csr|hydration/i,
   ],
   "TypeScript و JavaScript": [
-    /typescript|javascript|html|css|browser|frontend|web development|webgpu|webassembly|wasm|component model|graphics|python|flask|fastapi/i,
+    /typescript|javascript|html|css|browser|frontend|web development|webgpu|webassembly|wasm|component model|graphics|python|flask|fastapi|rendering|fonts|rtl|i18n|localization|persian|event loop|async|\bweb\b/i,
   ],
   "Backend و API": [
-    /api|backend|rest|webhook|rate limiting|http|error handling|validation|openid|pkce/i,
+    /api|backend|rest|webhook|rate limiting|http|error handling|validation|openid|pkce|data fetching|serverless|queue|background jobs|worker|idempotency/i,
   ],
   "Database": [
-    /database|sql|postgres|nosql|redis|index|query|orm|n\+1|transaction|acid|pagination|connection pool|prisma/i,
+    /database|sql|postgres|nosql|redis|index|query|orm|n\+1|transaction|acid|pagination|connection pool|prisma|explain|\bdata\b/i,
   ],
   "امنیت و حریم خصوصی": [
-    /security|auth|passkey|webauthn|cors|csrf|cookie|csp|xss|authorization|privacy|least privilege|sandbox|injection|secrets/i,
+    /security|auth|passkey|webauthn|cors|csrf|cookie|csp|xss|authorization|privacy|least privilege|sandbox|injection|secrets|cryptography|\bjwt\b|session|file upload|owasp/i,
   ],
   "عملکرد و بهینه‌سازی": [
-    /performance|cache|revalidation|core web vitals|lcp|inp|cls|optimization|latency|throughput|time to first token/i,
+    /performance|cache|revalidation|core web vitals|lcp|inp|cls|optimization|latency|throughput|time to first token|\bcaching\b/i,
   ],
   "DevOps و Git": [
-    /docker|git|github|ci\/cd|devops|deployment|release|environment variables|container|automation|workflow|developer tools|supply chain/i,
+    /docker|git|github|ci\/cd|devops|deployment|release|environment variables|container|automation|workflow|developer tools|supply chain|feature flags|version control/i,
   ],
   "کیفیت و تجربه کاربری": [
-    /test|quality|accessibility|ux|ui|design|mock|fixture|code review|documentation|observability|monitoring|tracing|reliability|incident|loading|design tokens/i,
+    /test|quality|accessibility|ux|ui|design|mock|fixture|code review|documentation|observability|monitoring|tracing|reliability|incident|loading|design tokens|debugging|logging|metrics|developer experience|bug|software engineering|problem solving|technical debt|best practices|integration|playwright|architecture decision records|\barchitecture\b|software architecture|\bcomponent\b|\berror\b|docs|\bsearch\b|developer|career|programming|open source/i,
   ],
 };
 
