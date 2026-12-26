@@ -68,9 +68,14 @@ export function BlogList() {
   const rawCategory = searchParams.get("category");
   const rawTag = searchParams.get("tag");
   /* Unknown values (stale bookmarks) degrade to "no filter" instead of an empty page. */
+  const normalizedCategory = rawCategory ? normalizeBlogCategory(rawCategory) : null;
+  const normalizedTag = rawTag ? normalizeBlogTag(rawTag) : null;
   const activeCategory =
-    rawCategory && allCategories.includes(rawCategory) ? rawCategory : null;
-  const activeTag = rawTag && allTags.includes(rawTag) ? rawTag : null;
+    normalizedCategory && allCategories.includes(normalizedCategory)
+      ? normalizedCategory
+      : null;
+  const activeTag =
+    normalizedTag && allTags.includes(normalizedTag) ? normalizedTag : null;
 
   const setParam = (key: string, value: string | null) => {
     const params = new URLSearchParams(searchParams.toString());
