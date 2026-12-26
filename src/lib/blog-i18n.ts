@@ -46,22 +46,86 @@ export function fmtNum(n: number, lang: Lang): string {
 /* ------------------------------------------------------------------ */
 
 const CATEGORY_EN: Record<string, string> = {
-  "معماری وب": "Web Architecture",
-  "زیرساخت و انتشار": "Infrastructure & Delivery",
-  "تجربه کاربری": "User Experience",
-  "هوش مصنوعی و برنامه‌نویسی": "AI & Programming",
-  "مهندسی نرم‌افزار": "Software Engineering",
-  "مسیر برنامه‌نویسی": "The Coding Journey",
-  "ابزارهای توسعه": "Development Tools",
-  "امنیت": "Security",
-  "مهارت‌های برنامه‌نویسی": "Programming Skills",
-  "آینده برنامه‌نویسی": "Future of Programming",
-  "هوش مصنوعی": "AI",
-  "AI و کیفیت": "AI & Quality",
-  "امنیت وب": "Web Security",
-  "Flask و امنیت": "Flask & Security",
-  "Git و GitHub": "Git & GitHub",
+  "هوش مصنوعی و Agentها": "AI & Agents",
+  "توسعه وب و فرانت‌اند": "Web & Frontend",
+  "بک‌اند و API": "Backend & APIs",
+  "پایگاه داده": "Databases",
+  "عملکرد و بهینه‌سازی": "Performance & Optimization",
+  "امنیت و حریم خصوصی": "Security & Privacy",
+  "معماری و مهندسی نرم‌افزار": "Architecture & Software Engineering",
+  "ابزارها و DevOps": "Tools & DevOps",
+  "تجربه کاربری و طراحی": "UX & Design",
 };
+
+const CATEGORY_GROUPS: Record<string, string[]> = {
+  "هوش مصنوعی و Agentها": [
+    "هوش مصنوعی", "هوش مصنوعی و برنامه‌نویسی", "AI و کیفیت",
+    "AI Agents", "AI Infrastructure",
+  ],
+  "توسعه وب و فرانت‌اند": [
+    "Web Development", "Frontend", "JavaScript", "Full Stack",
+  ],
+  "بک‌اند و API": ["Backend", "Flask"],
+  "پایگاه داده": ["Database"],
+  "عملکرد و بهینه‌سازی": ["Performance", "Database Performance"],
+  "امنیت و حریم خصوصی": ["امنیت", "امنیت وب", "Authentication", "Flask و امنیت"],
+  "معماری و مهندسی نرم‌افزار": [
+    "معماری وب", "مهندسی نرم‌افزار", "Workflow", "Testing",
+    "مسیر برنامه‌نویسی", "مهارت‌های برنامه‌نویسی", "آینده برنامه‌نویسی",
+  ],
+  "ابزارها و DevOps": [
+    "ابزارهای توسعه", "زیرساخت و انتشار", "Git و GitHub", "DevOps",
+  ],
+  "تجربه کاربری و طراحی": ["تجربه کاربری", "Accessibility"],
+};
+
+export const BLOG_CATEGORIES = Object.keys(CATEGORY_EN);
+
+export function normalizeBlogCategory(category: string): string {
+  for (const [normalized, values] of Object.entries(CATEGORY_GROUPS)) {
+    if (normalized === category || values.includes(category)) return normalized;
+  }
+  return "معماری و مهندسی نرم‌افزار";
+}
+
+const TAG_GROUPS: Record<string, RegExp[]> = {
+  "هوش مصنوعی و Agentها": [
+    /ai|llm|agent|rag|embedding|prompt|mcp|a2a|model|inference|multimodal|token|context|tool calling|harness|eval|spec-driven|fine.?tuning|rerank|vector search|synthetic data/i,
+  ],
+  "React و Next.js": [
+    /react|next\.js|server components|client components|ssr|ssg|isr|csr|hydration/i,
+  ],
+  "TypeScript و JavaScript": [
+    /typescript|javascript|html|css|browser|webgpu|webassembly|wasm|component model|graphics|python|flask|fastapi/i,
+  ],
+  "Backend و API": [
+    /api|backend|rest|webhook|rate limiting|http|error handling|validation|oauth|openid|pkce/i,
+  ],
+  "Database": [
+    /database|sql|postgres|nosql|redis|index|query|orm|n\+1|transaction|acid|pagination|connection pool|prisma/i,
+  ],
+  "امنیت و حریم خصوصی": [
+    /security|auth|passkey|webauthn|cors|csrf|cookie|csp|xss|authorization|privacy|least privilege|sandbox|injection|secrets/i,
+  ],
+  "عملکرد و بهینه‌سازی": [
+    /performance|cache|revalidation|core web vitals|lcp|inp|cls|optimization|latency|throughput|time to first token/i,
+  ],
+  "DevOps و Git": [
+    /docker|git|github|ci\/cd|devops|deployment|release|environment variables|container|automation|workflow|developer tools|supply chain/i,
+  ],
+  "کیفیت و تجربه کاربری": [
+    /test|quality|accessibility|ux|ui|design|mock|fixture|code review|documentation|observability|monitoring|tracing|reliability|incident|loading|design tokens/i,
+  ],
+};
+
+export const BLOG_TAGS = Object.keys(TAG_GROUPS);
+
+export function normalizeBlogTag(tag: string): string {
+  for (const [normalized, patterns] of Object.entries(TAG_GROUPS)) {
+    if (patterns.some((pattern) => pattern.test(tag))) return normalized;
+  }
+  return "کیفیت و تجربه کاربری";
+}
 
 const LEVEL_EN: Record<string, string> = {
   "متوسط تا پیشرفته": "Intermediate to advanced",
@@ -71,103 +135,15 @@ const LEVEL_EN: Record<string, string> = {
 };
 
 const TAG_EN: Record<string, string> = {
-  "برنامه‌نویسی": "Programming",
-  "آینده برنامه‌نویسی": "Future of Programming",
-  "توسعه وب": "Web Development",
-  "پروژه": "Projects",
-  "یادگیری برنامه‌نویسی": "Learning to Code",
-  "کیفیت نرم‌افزار": "Software Quality",
-  "بهینه‌سازی": "Optimization",
-  "استانداردهای وب": "Web Standards",
-  "امنیت وب": "Web Security",
-  "امنیت": "Security",
-  "متن‌باز": "Open Source",
-  "چک‌لیست": "Checklist",
-  "هوش مصنوعی": "AI",
+  "هوش مصنوعی و Agentها": "AI & Agents",
+  "React و Next.js": "React & Next.js",
+  "TypeScript و JavaScript": "TypeScript & JavaScript",
+  "Backend و API": "Backend & APIs",
+  "Database": "Database",
+  "امنیت و حریم خصوصی": "Security & Privacy",
+  "عملکرد و بهینه‌سازی": "Performance & Optimization",
+  "DevOps و Git": "DevOps & Git",
+  "کیفیت و تجربه کاربری": "Quality & UX",
 };
 
-/* ------------------------------------------------------------------ */
-/* Field resolvers                                                     */
-/* ------------------------------------------------------------------ */
 
-export function postTitle(post: BlogPost, lang: Lang): string {
-  return lang === "en" && post.titleEn ? post.titleEn : post.title;
-}
-
-export function postExcerpt(post: BlogPost, lang: Lang): string {
-  return lang === "en" && post.excerptEn ? post.excerptEn : post.excerpt;
-}
-
-export function postCategory(post: BlogPost, lang: Lang): string {
-  if (lang !== "en") return post.category;
-  return CATEGORY_EN[post.category] ?? post.category;
-}
-
-export function postLevel(post: BlogPost, lang: Lang): string {
-  if (lang !== "en") return post.level;
-  return LEVEL_EN[post.level] ?? post.level;
-}
-
-export function postTags(post: BlogPost, lang: Lang): string[] {
-  if (lang !== "en") return post.tags;
-  return post.tags.map((tag) => TAG_EN[tag] ?? tag);
-}
-
-/** Translate a raw category key (for filter chips). */
-export function translateCategory(category: string, lang: Lang): string {
-  if (lang !== "en") return category;
-  return CATEGORY_EN[category] ?? category;
-}
-
-/** Translate a raw tag key (for filter chips). */
-export function translateTag(tag: string, lang: Lang): string {
-  if (lang !== "en") return tag;
-  return TAG_EN[tag] ?? tag;
-}
-
-/** "۱۲ شهریور ۱۴۰۵" (fa) / "Sep 3, 2026" (en) — always from dateISO. */
-export function postDate(post: BlogPost, lang: Lang): string {
-  try {
-    return new Intl.DateTimeFormat(
-      lang === "fa" ? "fa-IR" : "en-US",
-      { dateStyle: "long" }
-    ).format(new Date(post.dateISO));
-  } catch {
-    return lang === "en" ? post.dateISO : post.date;
-  }
-}
-
-/** "۸ دقیقه مطالعه" (fa) / "8 min read" (en). */
-export function postReadingTime(post: BlogPost, lang: Lang): string {
-  const minutes = parseNumeric(post.readingTime);
-  return lang === "fa"
-    ? `${fmtNum(minutes, "fa")} دقیقه مطالعه`
-    : `${minutes || 8} min read`;
-}
-
-/** Views line: "۱٬۲۳۴ بازدید" / "1,234 views". */
-export function viewsLine(views: number, lang: Lang): string {
-  const n =
-    lang === "fa"
-      ? new Intl.NumberFormat("fa-IR").format(views)
-      : new Intl.NumberFormat("en-US").format(views);
-  return lang === "fa" ? `${n} بازدید` : `${n} views`;
-}
-
-/**
- * True when the post matches the search query in EITHER language —
- * so an English visitor can find a post by its Persian tag too.
- */
-export function postMatchesQuery(post: BlogPost, q: string): boolean {
-  if (!q) return true;
-  return (
-    post.title.includes(q) ||
-    post.excerpt.includes(q) ||
-    post.category.includes(q) ||
-    post.tags.some((t) => t.includes(q)) ||
-    (post.titleEn ? post.titleEn.toLowerCase().includes(q.toLowerCase()) : false) ||
-    (post.excerptEn ? post.excerptEn.toLowerCase().includes(q.toLowerCase()) : false) ||
-    (CATEGORY_EN[post.category] ?? "").toLowerCase().includes(q.toLowerCase()) ||
-    post.tags.some((t) => (TAG_EN[t] ?? "").toLowerCase().includes(q.toLowerCase()))
-  );
-}
