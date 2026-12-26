@@ -9,6 +9,8 @@ import {
   CalendarDays,
   Clock3,
   Eye,
+  ChevronLeft,
+  ChevronRight,
   FerrisWheel,
   FolderOpen,
   Search,
@@ -25,6 +27,10 @@ import { TiltCard } from "@/components/site/tilt-card";
 import { blogPosts } from "@/lib/site-data";
 import {
   fmtNum,
+  BLOG_CATEGORIES,
+  BLOG_TAGS,
+  normalizeBlogCategory,
+  normalizeBlogTag,
   postCategory,
   postDate,
   postExcerpt,
@@ -39,10 +45,10 @@ import {
 import { useLang } from "@/lib/lang";
 import { cn } from "@/lib/utils";
 
-/** Unique tag list in order of first appearance (raw keys = URL params). */
-const allTags = [...new Set(blogPosts.flatMap((p) => p.tags))];
-/** Unique category list in order of first appearance (raw keys = URL params). */
-const allCategories = [...new Set(blogPosts.map((p) => p.category))];
+/** A deliberately small, consistent taxonomy across the whole archive. */
+const allTags = BLOG_TAGS;
+const allCategories = BLOG_CATEGORIES;
+const PAGE_SIZE = 10;
 
 const chipBase =
   "rounded-full border px-3 py-1 text-xs font-medium transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring";
@@ -73,6 +79,8 @@ export function BlogList() {
     } else {
       params.delete(key);
     }
+    // Any filter change starts at the first page.
+    params.delete("page");
     const qs = params.toString();
     router.replace(qs ? `/blog?${qs}` : "/blog", { scroll: false });
   };
@@ -98,6 +106,8 @@ export function BlogList() {
       const params = new URLSearchParams(window.location.search);
       if (value) params.set("q", value);
       else params.delete("q");
+      // A new search always starts at page one.
+      params.delete("page");
       const qs = params.toString();
       router.replace(qs ? `/blog?${qs}` : "/blog", { scroll: false });
     },
@@ -138,12 +148,43 @@ export function BlogList() {
     const q = query.trim();
     return blogPosts.filter(
       (p) =>
-        (!activeTag || p.tags.includes(activeTag)) &&
-        (!activeCategory || p.category === activeCategory) &&
+        (!activeTag || p.tags.some((tag) => normalizeBlogTag(tag) === activeTag)) &&
+        (!activeCategory || normalizeBlogCategory(p.category) === activeCategory) &&
         /* Search matches Persian AND English fields in both languages. */
         postMatchesQuery(p, q)
     );
   }, [activeTag, activeCategory, query]);
+
+  const rawPage = searchParams.get("page") ?? "1";
+  const requestedPage = Math.max(1, Number.parseInt(rawPage, 10) || 1);
+  const pageCount = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
+  // While a debounced search is being typed, show its first page immediately.
+  const currentPage =
+    query.trim() !== rawQuery ? 1 : Math.min(requestedPage, pageCount);
+  const visiblePosts = filtered.slice(
+    (currentPage - 1) * PAGE_SIZE,
+    currentPage * PAGE_SIZE
+  );
+  const firstVisible = filtered.length === 0 ? 0 : (currentPage - 1) * PAGE_SIZE + 1;
+  const lastVisible = Math.min(currentPage * PAGE_SIZE, filtered.length);
+
+  useEffect(() => {
+    if (query.trim() !== rawQuery || requestedPage === currentPage) return;
+    const params = new URLSearchParams(window.location.search);
+    if (currentPage === 1) params.delete("page");
+    else params.set("page", String(currentPage));
+    const qs = params.toString();
+    router.replace(qs ? `/blog?${qs}` : "/blog", { scroll: false });
+  }, [query, rawQuery, requestedPage, currentPage, router]);
+
+  const setPage = (nextPage: number) => {
+    const next = Math.max(1, Math.min(nextPage, pageCount));
+    const params = new URLSearchParams(searchParams.toString());
+    if (next === 1) params.delete("page");
+    else params.set("page", String(next));
+    const qs = params.toString();
+    router.replace(qs ? `/blog?${qs}` : "/blog", { scroll: false });
+  };
 
   const hasActiveFilters = Boolean(activeTag || activeCategory || query.trim());
   const clearAll = () => {
@@ -154,6 +195,8 @@ export function BlogList() {
   };
 
   const ArrowIcon = lang === "fa" ? ArrowLeft : ArrowRight;
+  const PreviousIcon = lang === "fa" ? ChevronRight : ChevronLeft;
+  const NextIcon = lang === "fa" ? ChevronLeft : ChevronRight;
 
   return (
     <section id="blog" className="scroll-mt-24 pt-16 md:pt-24 pb-8 md:pb-16">
@@ -280,7 +323,7 @@ export function BlogList() {
             </div>
 
             <div className="flex flex-wrap w-full gap-2 pt-2">
-              {filtered.map((post) => (
+              {visiblePosts.map((post) => (
                 <Link
                   key={post.slug}
                   href={`/blog/${post.slug}`}
@@ -347,6 +390,62 @@ export function BlogList() {
                 </Link>
               ))}
             </div>
+
+            {filtered.length > 0 && (
+              <div className="mt-6 flex flex-col items-center gap-3">
+                <p className="text-xs text-muted-foreground" aria-live="polite">
+                  {lang === "fa"
+                    ? `نمایش ${fmtNum(firstVisible, lang)} تا ${fmtNum(lastVisible, lang)} از ${fmtNum(filtered.length, lang)} نوشته`
+                    : `Showing ${firstVisible}–${lastVisible} of ${filtered.length} posts`}
+                </p>
+
+                {pageCount > 1 && (
+                  <nav
+                    className="flex w-full flex-wrap items-center justify-center gap-2"
+                    aria-label={lang === "fa" ? "صفحه‌بندی نوشته‌های بلاگ" : "Blog pagination"}
+                  >
+                    <button
+                      type="button"
+                      onClick={() => setPage(currentPage - 1)}
+                      disabled={currentPage === 1}
+                      className="inline-flex items-center gap-1.5 rounded-lg border border-border/60 bg-card px-3 py-2 text-sm text-muted-foreground transition-colors hover:border-primary/40 hover:text-foreground disabled:pointer-events-none disabled:opacity-40"
+                    >
+                      <PreviousIcon className="h-4 w-4" aria-hidden="true" />
+                      {lang === "fa" ? "قبلی" : "Previous"}
+                    </button>
+
+                    <div className="flex flex-wrap items-center justify-center gap-1.5">
+                      {Array.from({ length: pageCount }, (_, index) => index + 1).map((page) => (
+                        <button
+                          key={page}
+                          type="button"
+                          onClick={() => setPage(page)}
+                          aria-label={lang === "fa" ? `صفحه ${fmtNum(page, lang)}` : `Page ${page}`}
+                          aria-current={currentPage === page ? "page" : undefined}
+                          className={cn(
+                            chipBase,
+                            "min-w-9 px-3 py-2 text-center",
+                            currentPage === page ? chipActive : chipIdle
+                          )}
+                        >
+                          {fmtNum(page, lang)}
+                        </button>
+                      ))}
+                    </div>
+
+                    <button
+                      type="button"
+                      onClick={() => setPage(currentPage + 1)}
+                      disabled={currentPage === pageCount}
+                      className="inline-flex items-center gap-1.5 rounded-lg border border-border/60 bg-card px-3 py-2 text-sm text-muted-foreground transition-colors hover:border-primary/40 hover:text-foreground disabled:pointer-events-none disabled:opacity-40"
+                    >
+                      {lang === "fa" ? "بعدی" : "Next"}
+                      <NextIcon className="h-4 w-4" aria-hidden="true" />
+                    </button>
+                  </nav>
+                )}
+              </div>
+            )}
 
             {filtered.length === 0 && (
               <div className="flex flex-col items-start gap-2 pt-4">
