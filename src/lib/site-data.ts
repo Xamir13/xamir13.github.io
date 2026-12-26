@@ -1,4 +1,5 @@
 import { aiBlogPosts } from "@/lib/blog-posts-ai";
+import { aiBlogPostsLatest } from "@/lib/blog-posts-ai-latest";
 
 import {
   AtSign,
@@ -3550,7 +3551,7 @@ Pull Request برای پیشنهاد تغییرات و بررسی آن‌ها پ
   },
 ];
 
-export const blogPosts: BlogPost[] = [...aiBlogPosts, ...originalBlogPosts].sort(
+export const blogPosts: BlogPost[] = [...aiBlogPosts, ...aiBlogPostsLatest, ...originalBlogPosts].sort(
   (a, b) => Date.parse(b.dateISO) - Date.parse(a.dateISO)
 );
 
