@@ -90,16 +90,16 @@ export function normalizeBlogCategory(category: string): string {
 
 const TAG_GROUPS: Record<string, RegExp[]> = {
   "هوش مصنوعی و Agentها": [
-    /ai|llm|agent|rag|embedding|prompt|mcp|a2a|model|inference|multimodal|token|context|tool calling|harness|eval|spec-driven|fine.?tuning|rerank|vector search|synthetic data/i,
+    /\bai\b|llm|agent|rag|embedding|prompt|mcp|a2a|model|inference|multimodal|token|context|tool calling|harness|eval|spec-driven|fine.?tuning|rerank|vector search|synthetic data/i,
   ],
   "React و Next.js": [
     /react|next\.js|server components|client components|ssr|ssg|isr|csr|hydration/i,
   ],
   "TypeScript و JavaScript": [
-    /typescript|javascript|html|css|browser|webgpu|webassembly|wasm|component model|graphics|python|flask|fastapi/i,
+    /typescript|javascript|html|css|browser|frontend|web development|webgpu|webassembly|wasm|component model|graphics|python|flask|fastapi/i,
   ],
   "Backend و API": [
-    /api|backend|rest|webhook|rate limiting|http|error handling|validation|oauth|openid|pkce/i,
+    /api|backend|rest|webhook|rate limiting|http|error handling|validation|openid|pkce/i,
   ],
   "Database": [
     /database|sql|postgres|nosql|redis|index|query|orm|n\+1|transaction|acid|pagination|connection pool|prisma/i,
@@ -147,3 +147,91 @@ const TAG_EN: Record<string, string> = {
 };
 
 
+
+/* ------------------------------------------------------------------ */
+/* Field resolvers                                                     */
+/* ------------------------------------------------------------------ */
+
+export function postTitle(post: BlogPost, lang: Lang): string {
+  return lang === "en" && post.titleEn ? post.titleEn : post.title;
+}
+
+export function postExcerpt(post: BlogPost, lang: Lang): string {
+  return lang === "en" && post.excerptEn ? post.excerptEn : post.excerpt;
+}
+
+export function postCategory(post: BlogPost, lang: Lang): string {
+  const category = normalizeBlogCategory(post.category);
+  return lang === "en" ? CATEGORY_EN[category] : category;
+}
+
+export function postLevel(post: BlogPost, lang: Lang): string {
+  if (lang !== "en") return post.level;
+  return LEVEL_EN[post.level] ?? post.level;
+}
+
+export function postTags(post: BlogPost, lang: Lang): string[] {
+  const tags = [...new Set(post.tags.map(normalizeBlogTag))];
+  return lang === "en" ? tags.map((tag) => TAG_EN[tag] ?? tag) : tags;
+}
+
+/** Translate a raw category key (for filter chips). */
+export function translateCategory(category: string, lang: Lang): string {
+  const normalized = normalizeBlogCategory(category);
+  return lang === "en" ? CATEGORY_EN[normalized] : normalized;
+}
+
+/** Translate a raw tag key (for filter chips). */
+export function translateTag(tag: string, lang: Lang): string {
+  const normalized = normalizeBlogTag(tag);
+  return lang === "en" ? TAG_EN[normalized] ?? normalized : normalized;
+}
+
+/** Format the stored ISO date in the active language. */
+export function postDate(post: BlogPost, lang: Lang): string {
+  try {
+    return new Intl.DateTimeFormat(
+      lang === "fa" ? "fa-IR" : "en-US",
+      { dateStyle: "long" }
+    ).format(new Date(post.dateISO));
+  } catch {
+    return lang === "en" ? post.dateISO : post.date;
+  }
+}
+
+/** "۸ دقیقه مطالعه" (fa) / "8 min read" (en). */
+export function postReadingTime(post: BlogPost, lang: Lang): string {
+  const minutes = parseNumeric(post.readingTime);
+  return lang === "fa"
+    ? `${fmtNum(minutes, "fa")} دقیقه مطالعه`
+    : `${minutes || 8} min read`;
+}
+
+/** Views line: "۱٬۲۳۴ بازدید" / "1,234 views". */
+export function viewsLine(views: number, lang: Lang): string {
+  const n =
+    lang === "fa"
+      ? new Intl.NumberFormat("fa-IR").format(views)
+      : new Intl.NumberFormat("en-US").format(views);
+  return lang === "fa" ? `${n} بازدید` : `${n} views`;
+}
+
+/** Match article text and the normalized taxonomy in either language. */
+export function postMatchesQuery(post: BlogPost, q: string): boolean {
+  if (!q) return true;
+  const normalizedQuery = q.toLowerCase();
+  const normalizedCategory = normalizeBlogCategory(post.category);
+  const normalizedTags = [...new Set(post.tags.map(normalizeBlogTag))];
+  return (
+    post.title.includes(q) ||
+    post.excerpt.includes(q) ||
+    post.category.includes(q) ||
+    normalizedCategory.includes(q) ||
+    post.tags.some((tag) => tag.includes(q)) ||
+    normalizedTags.some((tag) => tag.toLowerCase().includes(normalizedQuery)) ||
+    (post.titleEn?.toLowerCase().includes(normalizedQuery) ?? false) ||
+    (post.excerptEn?.toLowerCase().includes(normalizedQuery) ?? false) ||
+    (CATEGORY_EN[normalizedCategory]?.toLowerCase().includes(normalizedQuery) ?? false) ||
+    normalizedTags.some((tag) => (TAG_EN[tag] ?? "").toLowerCase().includes(normalizedQuery))
+  );
+}
